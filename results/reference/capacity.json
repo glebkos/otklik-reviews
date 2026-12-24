@@ -1,0 +1,3386 @@
+{
+  "settings": {
+    "rates": [
+      100,
+      200,
+      300,
+      400,
+      600,
+      800,
+      1200,
+      1600
+    ],
+    "duration": 10,
+    "warmup": 2,
+    "repeats": 2,
+    "processes": 3,
+    "clients": 100,
+    "name": "capacity"
+  },
+  "targets": {
+    "one": "http://gateway:81",
+    "four": "http://gateway"
+  },
+  "runs": [
+    {
+      "started_utc": "2026-12-24T21:29:22.958134+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 100,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.001,
+      "requests": 1000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.07,
+      "success_rps": 99.99,
+      "success_ratio": 0.9998671505513143,
+      "operations": {
+        "list": {
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 16.08
+        },
+        "search": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 20.46
+        },
+        "summary": {
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 9.86
+        },
+        "write": {
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 17.75
+        }
+      },
+      "nodes": {
+        "api1": 1000
+      },
+      "cache": {
+        "HIT": 367,
+        "MISS": 233
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 13.61,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 1,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 14.29,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 2,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 11.74,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 3,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 15.65,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 4,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 21.86,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 5,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 10.51,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 6,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 13.92,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 7,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 40.13,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 8,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 9.91,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 9,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 15.05,
+          "nodes": {
+            "api1": 100
+          }
+        }
+      ],
+      "node_count": 1,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 5,
+      "generator_lag_p95_ms": 3.07,
+      "configuration": "one",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:29:35.953897+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 100,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.072,
+      "requests": 1000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 74.58,
+      "success_rps": 99.29,
+      "success_ratio": 0.9928727699518705,
+      "operations": {
+        "list": {
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 93.34
+        },
+        "search": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 113.01
+        },
+        "summary": {
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.35
+        },
+        "write": {
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 28.35
+        }
+      },
+      "nodes": {
+        "api2": 250,
+        "api1": 250,
+        "api4": 250,
+        "api3": 250
+      },
+      "cache": {
+        "HIT": 370,
+        "MISS": 230
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 42.84,
+          "nodes": {
+            "api2": 25,
+            "api1": 25,
+            "api4": 25,
+            "api3": 25
+          }
+        },
+        {
+          "second": 1,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 62.14,
+          "nodes": {
+            "api4": 25,
+            "api2": 25,
+            "api1": 25,
+            "api3": 25
+          }
+        },
+        {
+          "second": 2,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 62.15,
+          "nodes": {
+            "api2": 25,
+            "api3": 25,
+            "api1": 25,
+            "api4": 25
+          }
+        },
+        {
+          "second": 3,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 54.84,
+          "nodes": {
+            "api2": 25,
+            "api1": 25,
+            "api4": 25,
+            "api3": 25
+          }
+        },
+        {
+          "second": 4,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 58.17,
+          "nodes": {
+            "api4": 25,
+            "api2": 25,
+            "api1": 25,
+            "api3": 25
+          }
+        },
+        {
+          "second": 5,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 21.91,
+          "nodes": {
+            "api3": 25,
+            "api2": 25,
+            "api1": 25,
+            "api4": 25
+          }
+        },
+        {
+          "second": 6,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 438.78,
+          "nodes": {
+            "api2": 25,
+            "api1": 25,
+            "api3": 25,
+            "api4": 25
+          }
+        },
+        {
+          "second": 7,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 207.18,
+          "nodes": {
+            "api4": 25,
+            "api3": 25,
+            "api2": 25,
+            "api1": 25
+          }
+        },
+        {
+          "second": 8,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 65.86,
+          "nodes": {
+            "api3": 25,
+            "api2": 25,
+            "api1": 25,
+            "api4": 25
+          }
+        },
+        {
+          "second": 9,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.9,
+          "nodes": {
+            "api2": 25,
+            "api1": 25,
+            "api4": 25,
+            "api3": 25
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 21,
+      "generator_lag_p95_ms": 3.16,
+      "configuration": "four",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:29:49.437484+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 100,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.048,
+      "requests": 1000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 68.93,
+      "success_rps": 99.53,
+      "success_ratio": 0.9952511421564013,
+      "operations": {
+        "list": {
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 55.34
+        },
+        "search": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 57.82
+        },
+        "summary": {
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.21
+        },
+        "write": {
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 24.86
+        }
+      },
+      "nodes": {
+        "api2": 250,
+        "api1": 250,
+        "api4": 250,
+        "api3": 250
+      },
+      "cache": {
+        "HIT": 375,
+        "MISS": 225
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.53,
+          "nodes": {
+            "api2": 25,
+            "api1": 25,
+            "api4": 25,
+            "api3": 25
+          }
+        },
+        {
+          "second": 1,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 61.54,
+          "nodes": {
+            "api4": 25,
+            "api2": 25,
+            "api1": 25,
+            "api3": 25
+          }
+        },
+        {
+          "second": 2,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 69.27,
+          "nodes": {
+            "api3": 25,
+            "api2": 25,
+            "api1": 25,
+            "api4": 25
+          }
+        },
+        {
+          "second": 3,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.82,
+          "nodes": {
+            "api2": 25,
+            "api1": 25,
+            "api4": 25,
+            "api3": 25
+          }
+        },
+        {
+          "second": 4,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 49.17,
+          "nodes": {
+            "api4": 25,
+            "api3": 25,
+            "api2": 25,
+            "api1": 25
+          }
+        },
+        {
+          "second": 5,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 54.55,
+          "nodes": {
+            "api3": 25,
+            "api2": 25,
+            "api1": 25,
+            "api4": 25
+          }
+        },
+        {
+          "second": 6,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.69,
+          "nodes": {
+            "api2": 25,
+            "api1": 25,
+            "api4": 25,
+            "api3": 25
+          }
+        },
+        {
+          "second": 7,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 61.65,
+          "nodes": {
+            "api4": 25,
+            "api2": 25,
+            "api3": 25,
+            "api1": 25
+          }
+        },
+        {
+          "second": 8,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.06,
+          "nodes": {
+            "api2": 25,
+            "api3": 25,
+            "api1": 25,
+            "api4": 25
+          }
+        },
+        {
+          "second": 9,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.93,
+          "nodes": {
+            "api2": 25,
+            "api1": 25,
+            "api4": 25,
+            "api3": 25
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 8,
+      "generator_lag_p95_ms": 3.09,
+      "configuration": "four",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:30:03.086209+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 100,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.002,
+      "requests": 1000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.17,
+      "success_rps": 99.98,
+      "success_ratio": 0.9997873697212502,
+      "operations": {
+        "list": {
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 15.36
+        },
+        "search": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 12.96
+        },
+        "summary": {
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 7.81
+        },
+        "write": {
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 12.15
+        }
+      },
+      "nodes": {
+        "api1": 1000
+      },
+      "cache": {
+        "HIT": 378,
+        "MISS": 222
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 14.22,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 1,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 9.12,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 2,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 11.45,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 3,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 9.36,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 4,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 11.02,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 5,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 11.15,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 6,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 9.96,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 7,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 9.49,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 8,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 10.28,
+          "nodes": {
+            "api1": 100
+          }
+        },
+        {
+          "second": 9,
+          "requests": 100,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 37.38,
+          "nodes": {
+            "api1": 100
+          }
+        }
+      ],
+      "node_count": 1,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 7,
+      "generator_lag_p95_ms": 3.22,
+      "configuration": "one",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:30:16.101033+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 200,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.037,
+      "requests": 2000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 78.19,
+      "success_rps": 199.26,
+      "success_ratio": 0.9963249800884064,
+      "operations": {
+        "list": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 76.88
+        },
+        "search": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.09
+        },
+        "summary": {
+          "requests": 1200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 79.3
+        },
+        "write": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 77.5
+        }
+      },
+      "nodes": {
+        "api1": 2000
+      },
+      "cache": {
+        "HIT": 800,
+        "MISS": 400
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 14.53,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 1,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 9.13,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 2,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 8.33,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 3,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 10.72,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 4,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 7.63,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 5,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 97.85,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 6,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 76.77,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 7,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 267.36,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 8,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.8,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 9,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 67.61,
+          "nodes": {
+            "api1": 200
+          }
+        }
+      ],
+      "node_count": 1,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 56,
+      "generator_lag_p95_ms": 3.17,
+      "configuration": "one",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:30:29.188579+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 200,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.013,
+      "requests": 2000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 74.39,
+      "success_rps": 199.73,
+      "success_ratio": 0.9986540552089365,
+      "operations": {
+        "list": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 63.12
+        },
+        "search": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 59.35
+        },
+        "summary": {
+          "requests": 1200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 77.47
+        },
+        "write": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 40.89
+        }
+      },
+      "nodes": {
+        "api2": 500,
+        "api1": 500,
+        "api4": 500,
+        "api3": 500
+      },
+      "cache": {
+        "HIT": 797,
+        "MISS": 403
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.45,
+          "nodes": {
+            "api2": 50,
+            "api1": 50,
+            "api4": 50,
+            "api3": 50
+          }
+        },
+        {
+          "second": 1,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 83.77,
+          "nodes": {
+            "api2": 50,
+            "api1": 50,
+            "api3": 50,
+            "api4": 50
+          }
+        },
+        {
+          "second": 2,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 78.04,
+          "nodes": {
+            "api4": 50,
+            "api3": 50,
+            "api2": 50,
+            "api1": 50
+          }
+        },
+        {
+          "second": 3,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.58,
+          "nodes": {
+            "api2": 50,
+            "api1": 50,
+            "api4": 50,
+            "api3": 50
+          }
+        },
+        {
+          "second": 4,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.15,
+          "nodes": {
+            "api3": 50,
+            "api2": 50,
+            "api4": 50,
+            "api1": 50
+          }
+        },
+        {
+          "second": 5,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.58,
+          "nodes": {
+            "api4": 50,
+            "api3": 50,
+            "api2": 50,
+            "api1": 50
+          }
+        },
+        {
+          "second": 6,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.47,
+          "nodes": {
+            "api2": 50,
+            "api1": 50,
+            "api4": 50,
+            "api3": 50
+          }
+        },
+        {
+          "second": 7,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 72.26,
+          "nodes": {
+            "api3": 50,
+            "api2": 50,
+            "api1": 50,
+            "api4": 50
+          }
+        },
+        {
+          "second": 8,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 65.64,
+          "nodes": {
+            "api4": 50,
+            "api3": 50,
+            "api2": 50,
+            "api1": 50
+          }
+        },
+        {
+          "second": 9,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 63.81,
+          "nodes": {
+            "api2": 50,
+            "api4": 50,
+            "api3": 50,
+            "api1": 50
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 15,
+      "generator_lag_p95_ms": 3.14,
+      "configuration": "four",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:30:42.458990+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 200,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.049,
+      "requests": 2000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 72.51,
+      "success_rps": 199.03,
+      "success_ratio": 0.9951712833396784,
+      "operations": {
+        "list": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 60.48
+        },
+        "search": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 57.68
+        },
+        "summary": {
+          "requests": 1200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.53
+        },
+        "write": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 26.24
+        }
+      },
+      "nodes": {
+        "api2": 500,
+        "api1": 500,
+        "api4": 500,
+        "api3": 500
+      },
+      "cache": {
+        "HIT": 809,
+        "MISS": 391
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 77.42,
+          "nodes": {
+            "api2": 50,
+            "api1": 50,
+            "api4": 50,
+            "api3": 50
+          }
+        },
+        {
+          "second": 1,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.22,
+          "nodes": {
+            "api2": 50,
+            "api3": 50,
+            "api1": 50,
+            "api4": 50
+          }
+        },
+        {
+          "second": 2,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.67,
+          "nodes": {
+            "api4": 50,
+            "api3": 50,
+            "api2": 50,
+            "api1": 50
+          }
+        },
+        {
+          "second": 3,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.45,
+          "nodes": {
+            "api2": 50,
+            "api1": 50,
+            "api4": 50,
+            "api3": 50
+          }
+        },
+        {
+          "second": 4,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.9,
+          "nodes": {
+            "api2": 50,
+            "api1": 50,
+            "api4": 50,
+            "api3": 50
+          }
+        },
+        {
+          "second": 5,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 61.34,
+          "nodes": {
+            "api4": 50,
+            "api3": 50,
+            "api2": 50,
+            "api1": 50
+          }
+        },
+        {
+          "second": 6,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.69,
+          "nodes": {
+            "api2": 50,
+            "api1": 50,
+            "api4": 50,
+            "api3": 50
+          }
+        },
+        {
+          "second": 7,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 69.3,
+          "nodes": {
+            "api3": 50,
+            "api2": 50,
+            "api1": 50,
+            "api4": 50
+          }
+        },
+        {
+          "second": 8,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.89,
+          "nodes": {
+            "api4": 50,
+            "api3": 50,
+            "api2": 50,
+            "api1": 50
+          }
+        },
+        {
+          "second": 9,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.81,
+          "nodes": {
+            "api1": 50,
+            "api4": 50,
+            "api2": 50,
+            "api3": 50
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 13,
+      "generator_lag_p95_ms": 2.8,
+      "configuration": "four",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:30:55.436304+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 200,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.053,
+      "requests": 2000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 85.62,
+      "success_rps": 198.94,
+      "success_ratio": 0.9947169046367675,
+      "operations": {
+        "list": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 78.9
+        },
+        "search": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 87.64
+        },
+        "summary": {
+          "requests": 1200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 82.36
+        },
+        "write": {
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 103.59
+        }
+      },
+      "nodes": {
+        "api1": 2000
+      },
+      "cache": {
+        "HIT": 810,
+        "MISS": 390
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.77,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 1,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.5,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 2,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.46,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 3,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.86,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 4,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 97.8,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 5,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 59.61,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 6,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.69,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 7,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 72.44,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 8,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 316.61,
+          "nodes": {
+            "api1": 200
+          }
+        },
+        {
+          "second": 9,
+          "requests": 200,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 225.13,
+          "nodes": {
+            "api1": 200
+          }
+        }
+      ],
+      "node_count": 1,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 67,
+      "generator_lag_p95_ms": 2.97,
+      "configuration": "one",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:31:08.253268+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 300,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.069,
+      "requests": 3000,
+      "errors": 12,
+      "error_rate": 0.004,
+      "p95_ms": 181.91,
+      "success_rps": 296.74,
+      "success_ratio": 0.989140626576437,
+      "operations": {
+        "list": {
+          "requests": 300,
+          "errors": 1,
+          "error_rate": 0.0033333333333333335,
+          "p95_ms": 227.38
+        },
+        "search": {
+          "requests": 600,
+          "errors": 2,
+          "error_rate": 0.0033333333333333335,
+          "p95_ms": 183.68
+        },
+        "summary": {
+          "requests": 1800,
+          "errors": 7,
+          "error_rate": 0.0038888888888888888,
+          "p95_ms": 175.92
+        },
+        "write": {
+          "requests": 300,
+          "errors": 2,
+          "error_rate": 0.006666666666666667,
+          "p95_ms": 241.43
+        }
+      },
+      "nodes": {
+        "api1": 2988
+      },
+      "cache": {
+        "HIT": 1228,
+        "MISS": 565
+      },
+      "error_types": {
+        "client_saturated": 12
+      },
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 76.73,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 1,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 61.48,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 2,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.25,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 3,
+          "requests": 300,
+          "errors": 12,
+          "error_rate": 0.04,
+          "p95_ms": 400.32,
+          "nodes": {
+            "api1": 288
+          }
+        },
+        {
+          "second": 4,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.96,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 5,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 105.08,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 6,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 72.63,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 7,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 69.99,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 8,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.13,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 9,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 67.17,
+          "nodes": {
+            "api1": 300
+          }
+        }
+      ],
+      "node_count": 1,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 98,
+      "generator_lag_p95_ms": 2.92,
+      "configuration": "one",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:31:21.053170+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 300,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.064,
+      "requests": 3000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 72.37,
+      "success_rps": 298.09,
+      "success_ratio": 0.9936388684393371,
+      "operations": {
+        "list": {
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 57.9
+        },
+        "search": {
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 55.7
+        },
+        "summary": {
+          "requests": 1800,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.82
+        },
+        "write": {
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 40.06
+        }
+      },
+      "nodes": {
+        "api2": 750,
+        "api1": 750,
+        "api4": 750,
+        "api3": 750
+      },
+      "cache": {
+        "MISS": 577,
+        "HIT": 1223
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.62,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 1,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 72.42,
+          "nodes": {
+            "api2": 75,
+            "api4": 75,
+            "api3": 75,
+            "api1": 75
+          }
+        },
+        {
+          "second": 2,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 80.38,
+          "nodes": {
+            "api2": 76,
+            "api1": 74,
+            "api4": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 3,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.26,
+          "nodes": {
+            "api1": 76,
+            "api4": 75,
+            "api3": 75,
+            "api2": 74
+          }
+        },
+        {
+          "second": 4,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 69.24,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 5,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.74,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 6,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 65.79,
+          "nodes": {
+            "api2": 75,
+            "api4": 75,
+            "api3": 75,
+            "api1": 75
+          }
+        },
+        {
+          "second": 7,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 67.66,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 8,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 66.32,
+          "nodes": {
+            "api2": 75,
+            "api4": 75,
+            "api3": 75,
+            "api1": 75
+          }
+        },
+        {
+          "second": 9,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.79,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 21,
+      "generator_lag_p95_ms": 2.56,
+      "configuration": "four",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:31:33.852759+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 300,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.088,
+      "requests": 3000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 76.88,
+      "success_rps": 297.37,
+      "success_ratio": 0.9912304721033784,
+      "operations": {
+        "list": {
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 67.01
+        },
+        "search": {
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 59.98
+        },
+        "summary": {
+          "requests": 1800,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 78.44
+        },
+        "write": {
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.9
+        }
+      },
+      "nodes": {
+        "api2": 750,
+        "api1": 750,
+        "api4": 750,
+        "api3": 750
+      },
+      "cache": {
+        "HIT": 1232,
+        "MISS": 568
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 72.82,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 1,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.86,
+          "nodes": {
+            "api3": 75,
+            "api1": 75,
+            "api4": 75,
+            "api2": 75
+          }
+        },
+        {
+          "second": 2,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 69.79,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 3,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.25,
+          "nodes": {
+            "api2": 75,
+            "api3": 75,
+            "api1": 75,
+            "api4": 75
+          }
+        },
+        {
+          "second": 4,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 76.02,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api3": 75,
+            "api4": 75
+          }
+        },
+        {
+          "second": 5,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.76,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 6,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.1,
+          "nodes": {
+            "api1": 75,
+            "api4": 75,
+            "api2": 75,
+            "api3": 75
+          }
+        },
+        {
+          "second": 7,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 147.14,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api3": 75,
+            "api4": 75
+          }
+        },
+        {
+          "second": 8,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.25,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api3": 75,
+            "api4": 75
+          }
+        },
+        {
+          "second": 9,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 88.45,
+          "nodes": {
+            "api2": 75,
+            "api1": 75,
+            "api4": 75,
+            "api3": 75
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 42,
+      "generator_lag_p95_ms": 2.76,
+      "configuration": "four",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:31:47.029956+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 300,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.065,
+      "requests": 3000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 81.37,
+      "success_rps": 298.06,
+      "success_ratio": 0.9935285643648406,
+      "operations": {
+        "list": {
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.76
+        },
+        "search": {
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 69.68
+        },
+        "summary": {
+          "requests": 1800,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 81.77
+        },
+        "write": {
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 91.21
+        }
+      },
+      "nodes": {
+        "api1": 3000
+      },
+      "cache": {
+        "HIT": 1237,
+        "MISS": 563
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 80.52,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 1,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 164.11,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 2,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 64.34,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 3,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 69.3,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 4,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 64.25,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 5,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 63.75,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 6,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 80.73,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 7,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 78.54,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 8,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.84,
+          "nodes": {
+            "api1": 300
+          }
+        },
+        {
+          "second": 9,
+          "requests": 300,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 77.14,
+          "nodes": {
+            "api1": 300
+          }
+        }
+      ],
+      "node_count": 1,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 45,
+      "generator_lag_p95_ms": 2.79,
+      "configuration": "one",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:32:00.661931+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 400,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.043,
+      "requests": 4000,
+      "errors": 51,
+      "error_rate": 0.01275,
+      "p95_ms": 127.56,
+      "success_rps": 393.21,
+      "success_ratio": 0.9830214630870961,
+      "operations": {
+        "list": {
+          "requests": 400,
+          "errors": 6,
+          "error_rate": 0.015,
+          "p95_ms": 122.04
+        },
+        "search": {
+          "requests": 800,
+          "errors": 11,
+          "error_rate": 0.01375,
+          "p95_ms": 124.65
+        },
+        "summary": {
+          "requests": 2400,
+          "errors": 28,
+          "error_rate": 0.011666666666666667,
+          "p95_ms": 126.31
+        },
+        "write": {
+          "requests": 400,
+          "errors": 6,
+          "error_rate": 0.015,
+          "p95_ms": 144.61
+        }
+      },
+      "nodes": {
+        "api1": 3949
+      },
+      "cache": {
+        "HIT": 1661,
+        "MISS": 711
+      },
+      "error_types": {
+        "client_saturated": 50,
+        "HTTP 502": 1
+      },
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 122.87,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 1,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 90.09,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 2,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 65.81,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 3,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.04,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 4,
+          "requests": 400,
+          "errors": 1,
+          "error_rate": 0.0025,
+          "p95_ms": 133.41,
+          "nodes": {
+            "api1": 399
+          }
+        },
+        {
+          "second": 5,
+          "requests": 400,
+          "errors": 50,
+          "error_rate": 0.125,
+          "p95_ms": 399.15,
+          "nodes": {
+            "api1": 350
+          }
+        },
+        {
+          "second": 6,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 107.91,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 7,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.57,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 8,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 96.28,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 9,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.99,
+          "nodes": {
+            "api1": 400
+          }
+        }
+      ],
+      "node_count": 1,
+      "thresholds_met": false,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 100,
+      "generator_lag_p95_ms": 3.09,
+      "configuration": "one",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": false
+    },
+    {
+      "started_utc": "2026-12-24T21:32:13.760120+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 400,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.052,
+      "requests": 4000,
+      "errors": 1,
+      "error_rate": 0.00025,
+      "p95_ms": 116.6,
+      "success_rps": 397.84,
+      "success_ratio": 0.9945956979620101,
+      "operations": {
+        "list": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 129.86
+        },
+        "search": {
+          "requests": 800,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 131.5
+        },
+        "summary": {
+          "requests": 2400,
+          "errors": 1,
+          "error_rate": 0.0004166666666666667,
+          "p95_ms": 101.9
+        },
+        "write": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 138.21
+        }
+      },
+      "nodes": {
+        "api2": 1000,
+        "api4": 1000,
+        "api3": 1000,
+        "api1": 999
+      },
+      "cache": {
+        "MISS": 730,
+        "HIT": 1669
+      },
+      "error_types": {
+        "client_saturated": 1
+      },
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 133.34,
+          "nodes": {
+            "api2": 100,
+            "api4": 99,
+            "api3": 101,
+            "api1": 100
+          }
+        },
+        {
+          "second": 1,
+          "requests": 400,
+          "errors": 1,
+          "error_rate": 0.0025,
+          "p95_ms": 278.93,
+          "nodes": {
+            "api4": 101,
+            "api3": 99,
+            "api2": 100,
+            "api1": 99
+          }
+        },
+        {
+          "second": 2,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.58,
+          "nodes": {
+            "api2": 100,
+            "api1": 100,
+            "api3": 100,
+            "api4": 100
+          }
+        },
+        {
+          "second": 3,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 72.98,
+          "nodes": {
+            "api1": 100,
+            "api4": 100,
+            "api2": 100,
+            "api3": 100
+          }
+        },
+        {
+          "second": 4,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.0,
+          "nodes": {
+            "api2": 100,
+            "api3": 100,
+            "api1": 100,
+            "api4": 100
+          }
+        },
+        {
+          "second": 5,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.98,
+          "nodes": {
+            "api2": 100,
+            "api4": 100,
+            "api3": 100,
+            "api1": 100
+          }
+        },
+        {
+          "second": 6,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 79.34,
+          "nodes": {
+            "api1": 100,
+            "api3": 100,
+            "api2": 100,
+            "api4": 100
+          }
+        },
+        {
+          "second": 7,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 156.48,
+          "nodes": {
+            "api3": 100,
+            "api2": 100,
+            "api4": 100,
+            "api1": 100
+          }
+        },
+        {
+          "second": 8,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 73.62,
+          "nodes": {
+            "api2": 100,
+            "api4": 100,
+            "api1": 100,
+            "api3": 100
+          }
+        },
+        {
+          "second": 9,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.74,
+          "nodes": {
+            "api4": 100,
+            "api3": 100,
+            "api2": 100,
+            "api1": 100
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 75,
+      "generator_lag_p95_ms": 8.64,
+      "configuration": "four",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:32:26.604795+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 400,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.073,
+      "requests": 4000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 80.91,
+      "success_rps": 397.11,
+      "success_ratio": 0.9927681837395081,
+      "operations": {
+        "list": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 79.85
+        },
+        "search": {
+          "requests": 800,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 81.42
+        },
+        "summary": {
+          "requests": 2400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 80.79
+        },
+        "write": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 83.67
+        }
+      },
+      "nodes": {
+        "api1": 1000,
+        "api4": 1000,
+        "api2": 1000,
+        "api3": 1000
+      },
+      "cache": {
+        "HIT": 1681,
+        "MISS": 719
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.82,
+          "nodes": {
+            "api1": 100,
+            "api4": 100,
+            "api2": 100,
+            "api3": 100
+          }
+        },
+        {
+          "second": 1,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.97,
+          "nodes": {
+            "api4": 100,
+            "api2": 100,
+            "api3": 100,
+            "api1": 100
+          }
+        },
+        {
+          "second": 2,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.01,
+          "nodes": {
+            "api2": 100,
+            "api4": 100,
+            "api1": 100,
+            "api3": 100
+          }
+        },
+        {
+          "second": 3,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 71.3,
+          "nodes": {
+            "api1": 100,
+            "api3": 100,
+            "api2": 100,
+            "api4": 100
+          }
+        },
+        {
+          "second": 4,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 70.83,
+          "nodes": {
+            "api2": 100,
+            "api3": 100,
+            "api4": 100,
+            "api1": 100
+          }
+        },
+        {
+          "second": 5,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 76.02,
+          "nodes": {
+            "api2": 100,
+            "api4": 100,
+            "api3": 100,
+            "api1": 100
+          }
+        },
+        {
+          "second": 6,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 76.63,
+          "nodes": {
+            "api1": 100,
+            "api4": 100,
+            "api2": 100,
+            "api3": 100
+          }
+        },
+        {
+          "second": 7,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 81.36,
+          "nodes": {
+            "api3": 100,
+            "api2": 100,
+            "api4": 100,
+            "api1": 100
+          }
+        },
+        {
+          "second": 8,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 78.55,
+          "nodes": {
+            "api1": 100,
+            "api2": 100,
+            "api3": 100,
+            "api4": 100
+          }
+        },
+        {
+          "second": 9,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 190.59,
+          "nodes": {
+            "api1": 100,
+            "api4": 100,
+            "api2": 100,
+            "api3": 100
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 39,
+      "generator_lag_p95_ms": 3.06,
+      "configuration": "four",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:32:40.388838+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 400,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.05,
+      "requests": 4000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 85.4,
+      "success_rps": 398.0,
+      "success_ratio": 0.9950027144858027,
+      "operations": {
+        "list": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 79.04
+        },
+        "search": {
+          "requests": 800,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 84.47
+        },
+        "summary": {
+          "requests": 2400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 83.86
+        },
+        "write": {
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 104.01
+        }
+      },
+      "nodes": {
+        "api1": 4000
+      },
+      "cache": {
+        "HIT": 1682,
+        "MISS": 718
+      },
+      "error_types": {},
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 108.02,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 1,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 67.31,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 2,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 67.05,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 3,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 82.5,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 4,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 139.97,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 5,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 98.45,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 6,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 74.03,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 7,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 67.67,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 8,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 77.9,
+          "nodes": {
+            "api1": 400
+          }
+        },
+        {
+          "second": 9,
+          "requests": 400,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 68.75,
+          "nodes": {
+            "api1": 400
+          }
+        }
+      ],
+      "node_count": 1,
+      "thresholds_met": true,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 65,
+      "generator_lag_p95_ms": 2.34,
+      "configuration": "one",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": true
+    },
+    {
+      "started_utc": "2026-12-24T21:32:53.710926+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 600,
+      "cache_enabled": true,
+      "seed": 42,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.121,
+      "requests": 6000,
+      "errors": 313,
+      "error_rate": 0.05216666666666667,
+      "p95_ms": 306.21,
+      "success_rps": 561.89,
+      "success_ratio": 0.9364784304749704,
+      "operations": {
+        "list": {
+          "requests": 600,
+          "errors": 19,
+          "error_rate": 0.03166666666666667,
+          "p95_ms": 311.49
+        },
+        "search": {
+          "requests": 1200,
+          "errors": 67,
+          "error_rate": 0.05583333333333333,
+          "p95_ms": 292.14
+        },
+        "summary": {
+          "requests": 3600,
+          "errors": 195,
+          "error_rate": 0.05416666666666667,
+          "p95_ms": 297.51
+        },
+        "write": {
+          "requests": 600,
+          "errors": 32,
+          "error_rate": 0.05333333333333334,
+          "p95_ms": 367.34
+        }
+      },
+      "nodes": {
+        "api1": 1422,
+        "api4": 1421,
+        "api3": 1422,
+        "api2": 1422
+      },
+      "cache": {
+        "HIT": 2431,
+        "MISS": 974
+      },
+      "error_types": {
+        "client_saturated": 313
+      },
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 87.76,
+          "nodes": {
+            "api1": 150,
+            "api4": 150,
+            "api3": 150,
+            "api2": 150
+          }
+        },
+        {
+          "second": 1,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 304.14,
+          "nodes": {
+            "api1": 150,
+            "api4": 148,
+            "api3": 150,
+            "api2": 152
+          }
+        },
+        {
+          "second": 2,
+          "requests": 600,
+          "errors": 98,
+          "error_rate": 0.16333333333333333,
+          "p95_ms": 347.99,
+          "nodes": {
+            "api4": 127,
+            "api1": 126,
+            "api3": 126,
+            "api2": 123
+          }
+        },
+        {
+          "second": 3,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.96,
+          "nodes": {
+            "api4": 150,
+            "api1": 150,
+            "api2": 151,
+            "api3": 149
+          }
+        },
+        {
+          "second": 4,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 80.59,
+          "nodes": {
+            "api3": 150,
+            "api2": 150,
+            "api4": 150,
+            "api1": 150
+          }
+        },
+        {
+          "second": 5,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 88.85,
+          "nodes": {
+            "api4": 150,
+            "api2": 150,
+            "api1": 150,
+            "api3": 150
+          }
+        },
+        {
+          "second": 6,
+          "requests": 600,
+          "errors": 117,
+          "error_rate": 0.195,
+          "p95_ms": 566.01,
+          "nodes": {
+            "api4": 123,
+            "api3": 122,
+            "api2": 116,
+            "api1": 122
+          }
+        },
+        {
+          "second": 7,
+          "requests": 600,
+          "errors": 61,
+          "error_rate": 0.10166666666666667,
+          "p95_ms": 250.65,
+          "nodes": {
+            "api2": 139,
+            "api3": 134,
+            "api1": 133,
+            "api4": 133
+          }
+        },
+        {
+          "second": 8,
+          "requests": 600,
+          "errors": 15,
+          "error_rate": 0.025,
+          "p95_ms": 249.19,
+          "nodes": {
+            "api1": 146,
+            "api4": 146,
+            "api3": 146,
+            "api2": 147
+          }
+        },
+        {
+          "second": 9,
+          "requests": 600,
+          "errors": 22,
+          "error_rate": 0.03666666666666667,
+          "p95_ms": 240.48,
+          "nodes": {
+            "api2": 144,
+            "api1": 145,
+            "api4": 144,
+            "api3": 145
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": false,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 100,
+      "generator_lag_p95_ms": 126.19,
+      "configuration": "four",
+      "repeat": 1,
+      "routing_ok": true,
+      "passed": false
+    },
+    {
+      "started_utc": "2026-12-24T21:33:07.041949+00:00",
+      "duration_s": 10,
+      "warmup_s": 2,
+      "target_rps": 600,
+      "cache_enabled": true,
+      "seed": 43,
+      "products": 1000,
+      "users": 5000,
+      "elapsed_s": 10.473,
+      "requests": 6000,
+      "errors": 349,
+      "error_rate": 0.058166666666666665,
+      "p95_ms": 409.98,
+      "success_rps": 539.59,
+      "success_ratio": 0.8993158347954227,
+      "operations": {
+        "list": {
+          "requests": 600,
+          "errors": 33,
+          "error_rate": 0.055,
+          "p95_ms": 448.7
+        },
+        "search": {
+          "requests": 1200,
+          "errors": 68,
+          "error_rate": 0.056666666666666664,
+          "p95_ms": 422.74
+        },
+        "summary": {
+          "requests": 3600,
+          "errors": 204,
+          "error_rate": 0.056666666666666664,
+          "p95_ms": 403.5
+        },
+        "write": {
+          "requests": 600,
+          "errors": 44,
+          "error_rate": 0.07333333333333333,
+          "p95_ms": 454.19
+        }
+      },
+      "nodes": {
+        "api4": 1413,
+        "api3": 1412,
+        "api2": 1413,
+        "api1": 1413
+      },
+      "cache": {
+        "HIT": 2420,
+        "MISS": 976
+      },
+      "error_types": {
+        "client_saturated": 349
+      },
+      "seconds": [
+        {
+          "second": 0,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 80.03,
+          "nodes": {
+            "api4": 150,
+            "api3": 149,
+            "api2": 151,
+            "api1": 150
+          }
+        },
+        {
+          "second": 1,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 75.42,
+          "nodes": {
+            "api3": 150,
+            "api2": 149,
+            "api4": 151,
+            "api1": 150
+          }
+        },
+        {
+          "second": 2,
+          "requests": 600,
+          "errors": 144,
+          "error_rate": 0.24,
+          "p95_ms": 675.44,
+          "nodes": {
+            "api3": 116,
+            "api2": 118,
+            "api4": 110,
+            "api1": 112
+          }
+        },
+        {
+          "second": 3,
+          "requests": 600,
+          "errors": 67,
+          "error_rate": 0.11166666666666666,
+          "p95_ms": 221.35,
+          "nodes": {
+            "api2": 129,
+            "api1": 135,
+            "api4": 137,
+            "api3": 132
+          }
+        },
+        {
+          "second": 4,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 104.24,
+          "nodes": {
+            "api1": 150,
+            "api4": 150,
+            "api2": 150,
+            "api3": 150
+          }
+        },
+        {
+          "second": 5,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 111.65,
+          "nodes": {
+            "api3": 150,
+            "api1": 150,
+            "api4": 150,
+            "api2": 150
+          }
+        },
+        {
+          "second": 6,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 92.26,
+          "nodes": {
+            "api1": 150,
+            "api3": 150,
+            "api2": 151,
+            "api4": 149
+          }
+        },
+        {
+          "second": 7,
+          "requests": 600,
+          "errors": 0,
+          "error_rate": 0.0,
+          "p95_ms": 77.48,
+          "nodes": {
+            "api4": 150,
+            "api2": 149,
+            "api1": 151,
+            "api3": 150
+          }
+        },
+        {
+          "second": 8,
+          "requests": 600,
+          "errors": 6,
+          "error_rate": 0.01,
+          "p95_ms": 294.89,
+          "nodes": {
+            "api4": 150,
+            "api2": 149,
+            "api1": 147,
+            "api3": 148
+          }
+        },
+        {
+          "second": 9,
+          "requests": 600,
+          "errors": 132,
+          "error_rate": 0.22,
+          "p95_ms": 500.56,
+          "nodes": {
+            "api1": 118,
+            "api2": 117,
+            "api4": 116,
+            "api3": 117
+          }
+        }
+      ],
+      "node_count": 4,
+      "thresholds_met": false,
+      "processes": 3,
+      "client_limit": 100,
+      "max_in_flight": 100,
+      "generator_lag_p95_ms": 172.83,
+      "configuration": "four",
+      "repeat": 2,
+      "routing_ok": true,
+      "passed": false
+    }
+  ],
+  "stages": [
+    {
+      "configuration": "one",
+      "target_rps": 100,
+      "passed": true,
+      "median_success_rps": 99.98,
+      "errors": 0,
+      "max_in_flight": 7
+    },
+    {
+      "configuration": "four",
+      "target_rps": 100,
+      "passed": true,
+      "median_success_rps": 99.41,
+      "errors": 0,
+      "max_in_flight": 21
+    },
+    {
+      "configuration": "one",
+      "target_rps": 200,
+      "passed": true,
+      "median_success_rps": 199.1,
+      "errors": 0,
+      "max_in_flight": 67
+    },
+    {
+      "configuration": "four",
+      "target_rps": 200,
+      "passed": true,
+      "median_success_rps": 199.38,
+      "errors": 0,
+      "max_in_flight": 15
+    },
+    {
+      "configuration": "one",
+      "target_rps": 300,
+      "passed": true,
+      "median_success_rps": 297.4,
+      "errors": 12,
+      "max_in_flight": 98
+    },
+    {
+      "configuration": "four",
+      "target_rps": 300,
+      "passed": true,
+      "median_success_rps": 297.73,
+      "errors": 0,
+      "max_in_flight": 42
+    },
+    {
+      "configuration": "one",
+      "target_rps": 400,
+      "passed": false,
+      "median_success_rps": 395.61,
+      "errors": 51,
+      "max_in_flight": 100
+    },
+    {
+      "configuration": "four",
+      "target_rps": 400,
+      "passed": true,
+      "median_success_rps": 397.48,
+      "errors": 1,
+      "max_in_flight": 75
+    },
+    {
+      "configuration": "four",
+      "target_rps": 600,
+      "passed": false,
+      "median_success_rps": 550.74,
+      "errors": 662,
+      "max_in_flight": 100
+    }
+  ],
+  "bounds": {
+    "one": {
+      "last_pass_rps": 300,
+      "first_fail_rps": 400
+    },
+    "four": {
+      "last_pass_rps": 400,
+      "first_fail_rps": 600
+    }
+  },
+  "complete": true
+}

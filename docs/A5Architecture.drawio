@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="C1 Context" id="A5C1">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1000" pageHeight="707" pageScale="1" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" value="C1. Контекст сервиса отзывов и рейтингов" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22.1;fontColor=#142E47;fontStyle=1;spacing=0;" vertex="1">
+          <mxGeometry x="50" y="20" width="900" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" value="&lt;div style=&quot;font-size:10px;font-weight:bold;color:#E0EEFB&quot;&gt;ПОЛЬЗОВАТЕЛЬ&lt;/div&gt;&lt;div style=&quot;font-weight:bold;font-size:17px&quot;&gt;Покупатель&lt;/div&gt;&lt;div style=&quot;color:#E0EEFB;font-size:14px;margin-top:3px&quot;&gt;Читает отзывы, делится опытом&lt;br&gt;и отмечает полезные отзывы&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#142E47;strokeColor=#142E47;fontColor=#FFFFFF;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="80" y="170" width="315" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" value="&lt;div style=&quot;font-size:10px;font-weight:bold;color:#E0EEFB&quot;&gt;ПОЛЬЗОВАТЕЛЬ&lt;/div&gt;&lt;div style=&quot;font-weight:bold;font-size:17px&quot;&gt;Аналитик магазина&lt;/div&gt;&lt;div style=&quot;color:#E0EEFB;font-size:14px;margin-top:3px&quot;&gt;Следит за оценками и ищет причины&lt;br&gt;недовольства покупателей&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#142E47;strokeColor=#142E47;fontColor=#FFFFFF;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="605" y="170" width="315" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" value="&lt;div style=&quot;font-size:10px;font-weight:bold;color:#435E72&quot;&gt;ВНЕШНЯЯ СИСТЕМА&lt;/div&gt;&lt;div style=&quot;font-weight:bold;font-size:17px&quot;&gt;Витрина магазина&lt;/div&gt;&lt;div style=&quot;color:#435E72;font-size:14px;margin-top:3px&quot;&gt;Показывает карточку товара и форму&lt;br&gt;для нового отзыва&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F1F5F8;strokeColor=#A9BACC;fontColor=#142E47;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="80" y="371" width="315" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" value="&lt;div style=&quot;font-size:10px;font-weight:bold;color:#DBFBF2&quot;&gt;ПРОЕКТИРУЕМАЯ СИСТЕМА&lt;/div&gt;&lt;div style=&quot;font-weight:bold;font-size:17px&quot;&gt;Сервис отзывов и рейтингов&lt;/div&gt;&lt;div style=&quot;color:#DBFBF2;font-size:14px;margin-top:3px&quot;&gt;Хранит отзывы, рассчитывает рейтинг,&lt;br&gt;выполняет поиск и строит сводки&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#006859;strokeColor=#006859;fontColor=#FFFFFF;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="605" y="371" width="315" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" parent="1" source="c3" target="c5" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" parent="1" source="c4" target="c6" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" parent="1" source="c5" target="c6" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=1.0;exitY=0.4915254237288136;exitPerimeter=0;entryX=0.0;entryY=0.4915254237288136;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" value="Открывает товар,&#10;пишет отзыв, голосует" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13.8;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="247" y="291" width="190" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" value="Запрашивает оценки&#10;по дням и частые слова" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13.8;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="768" y="291" width="179" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" value="Запрашивает отзывы,&#10;передаёт оценки и голоса" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13.3;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="400" y="375" width="200" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" value="Тёмный блок — человек. Серый — внешняя система. Зелёный — сервис A5. Стрелка идёт от инициатора запроса." style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.7;fontColor=#435E72;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="45" y="514" width="910" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" value="Покупатель работает через витрину. Для проверки также доступны запросы через документацию API.&#10;Стрелки показывают, кто начинает взаимодействие." style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13.8;fontColor=#435E72;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="72" y="565" width="856" height="78" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="C2 Containers" id="A5C2">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1000" pageHeight="707" pageScale="1" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" value="C2. Приложения и хранилища сервиса A5" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=22.1;fontColor=#142E47;fontStyle=1;spacing=0;" vertex="1">
+          <mxGeometry x="50" y="20" width="900" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" value="" style="rounded=1;arcSize=4;dashed=1;fillColor=none;strokeColor=#84A9AA;strokeWidth=1.2;" vertex="1">
+          <mxGeometry x="45" y="231" width="910" height="353" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" value="ГРАНИЦА СЕРВИСА A5" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=11.0;fontColor=#006859;fontStyle=1;spacing=0;" vertex="1">
+          <mxGeometry x="61" y="238" width="199" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" value="&lt;div style=&quot;font-weight:bold;font-size:15px&quot;&gt;Витрина магазина&lt;/div&gt;&lt;div style=&quot;color:#435E72;font-size:13px;margin-top:3px&quot;&gt;Внешняя система&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F1F5F8;strokeColor=#A9BACC;fontColor=#142E47;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="111" y="145" width="308" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" value="&lt;div style=&quot;font-weight:bold;font-size:15px&quot;&gt;Аналитик магазина&lt;/div&gt;&lt;div style=&quot;color:#E0EEFB;font-size:13px;margin-top:3px&quot;&gt;Пользователь&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#142E47;strokeColor=#142E47;fontColor=#FFFFFF;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="581" y="145" width="308" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" value="&lt;div style=&quot;font-weight:bold;font-size:15px&quot;&gt;API отзывов  ·  Python / FastAPI&lt;/div&gt;&lt;div style=&quot;color:#DBFBF2;font-size:13px;margin-top:3px&quot;&gt;Проверяет запросы, считает рейтинг,&lt;br&gt;возвращает отзывы и аналитику&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#006859;strokeColor=#006859;fontColor=#FFFFFF;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="335" y="248" width="330" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" value="&lt;div style=&quot;font-weight:bold;font-size:17px&quot;&gt;Hazelcast&lt;/div&gt;&lt;div style=&quot;color:#155591;font-size:14px;margin-top:3px&quot;&gt;Кэш товаров и рейтингов.&lt;br&gt;Блокировка по ID товара&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E8F2FC;strokeColor=#A6C8E4;fontColor=#142E47;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="66" y="378" width="265" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" value="&lt;div style=&quot;font-weight:bold;font-size:17px&quot;&gt;MongoDB&lt;/div&gt;&lt;div style=&quot;color:#155591;font-size:14px;margin-top:3px&quot;&gt;Товары, авторы, отзывы, голоса&lt;br&gt;и задания на индексацию&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E8F2FC;strokeColor=#A6C8E4;fontColor=#142E47;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="368" y="378" width="264" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" value="&lt;div style=&quot;font-weight:bold;font-size:17px&quot;&gt;OpenSearch&lt;/div&gt;&lt;div style=&quot;color:#155591;font-size:14px;margin-top:3px&quot;&gt;Полнотекстовый поиск,&lt;br&gt;фильтры и агрегаты по дням&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E8F2FC;strokeColor=#A6C8E4;fontColor=#142E47;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="669" y="378" width="265" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" value="&lt;div style=&quot;font-weight:bold;font-size:15px&quot;&gt;Индексатор  ·  Python&lt;/div&gt;&lt;div style=&quot;color:#006859;font-size:13px;margin-top:3px&quot;&gt;Повторяет запись после сбоев&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E3F4EF;strokeColor=#82BEAE;fontColor=#006859;fontFamily=Arial;align=center;verticalAlign=middle;spacing=2;" vertex="1">
+          <mxGeometry x="521" y="512" width="262" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" parent="1" source="c5" target="c7" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.2545454545454545;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="265" y="213" />
+              <mxPoint x="419" y="213" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" parent="1" source="c6" target="c7" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.7454545454545455;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="735" y="213" />
+              <mxPoint x="581" y="213" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c14" parent="1" value="Отзывы, голоса и сводка&#10;HTTP / JSON" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.3;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="57" y="193" width="201" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" value="Запрос аналитики&#10;HTTP / JSON" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.3;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="741" y="193" width="202" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" parent="1" source="c7" target="c8" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=0.0;exitY=0.5294117647058824;exitPerimeter=0;entryX=0.4981132075471698;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="198" y="284" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" parent="1" source="c7" target="c9" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" parent="1" source="c7" target="c10" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=1.0;exitY=0.5294117647058824;exitPerimeter=0;entryX=0.5018867924528302;entryY=0.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="802" y="284" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c19" parent="1" value="Читает кэш, ставит&#10;блокировку&#10;Клиент Hazelcast" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.2;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="204" y="314" width="164" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" value="Читает и записывает&#10;Драйвер MongoDB" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.3;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="505" y="322" width="178" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" value="Ищет и группирует&#10;HTTP / JSON" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.3;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="805" y="303" width="147" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" parent="1" source="c11" target="c9" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=0.0;exitY=0.4918032786885246;exitPerimeter=0;entryX=0.2727272727272727;entryY=1.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="542" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" parent="1" source="c11" target="c10" edge="1" style="endArrow=block;endFill=1;rounded=0;strokeWidth=1.65;strokeColor=#536B80;exitX=1.0;exitY=0.4918032786885246;exitPerimeter=0;entryX=0.7245283018867924;entryY=1.0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="861" y="542" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c24" parent="1" value="Читает задания, отмечает выполнение&#10;Драйвер MongoDB" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="168" y="475" width="266" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="1" value="Обновляет индекс&#10;HTTP / JSON" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.5;fontColor=#1C354A;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="650" y="466" width="205" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="1" value="Стрелка показывает инициатора запроса. Один блок API представляет все экземпляры приложения." style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=12.7;fontColor=#435E72;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="45" y="586" width="910" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" parent="1" value="В границе сервиса показаны API, индексатор и три хранилища. Стрелка указывает, кто делает запрос.&#10;Обновление поискового индекса выполняется после фиксации отзыва в MongoDB." style="text;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13.8;fontColor=#435E72;fontStyle=0;spacing=0;" vertex="1">
+          <mxGeometry x="62" y="611" width="876" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

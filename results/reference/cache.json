@@ -1,0 +1,2397 @@
+{
+  "started_utc": "2026-12-20T12:36:52.373156+00:00",
+  "duration_s": 180,
+  "warmup_s": 30,
+  "target_rps": 50,
+  "cache_enabled": true,
+  "seed": 42,
+  "products": 1000,
+  "users": 5000,
+  "elapsed_s": 180.002,
+  "requests": 9000,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p95_ms": 18.49,
+  "success_rps": 50.0,
+  "operations": {
+    "list": {
+      "requests": 900,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 22.66
+    },
+    "search": {
+      "requests": 1800,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 23.93
+    },
+    "summary": {
+      "requests": 5400,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.35
+    },
+    "write": {
+      "requests": 900,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 22.25
+    }
+  },
+  "nodes": {
+    "api4": 2251,
+    "api1": 2249,
+    "api2": 2249,
+    "api3": 2251
+  },
+  "cache": {
+    "HIT": 3209,
+    "MISS": 2191
+  },
+  "error_types": {},
+  "seconds": [
+    {
+      "second": 0,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.13,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 1,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.4,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 2,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.93,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 3,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.53,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 4,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 34.06,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 5,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.81,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 6,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.16,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 7,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 19.37,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 8,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.94,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 9,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 36.86,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 10,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 210.61,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 11,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.88,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 12,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.59,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 13,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 18.2,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 14,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 86.63,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 15,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.98,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 16,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.81,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 17,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.36,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 18,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.87,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 19,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 45.59,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 20,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.57,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 21,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.73,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 22,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.1,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 23,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.08,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 24,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.89,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 25,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 18.91,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 26,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.33,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 27,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.05,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 28,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.65,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 29,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.6,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 30,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.61,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 31,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.73,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 32,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.65,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 33,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.22,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 34,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.19,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 35,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.36,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 36,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.58,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 37,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.11,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 38,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 18.09,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 39,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.34,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 40,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 26.72,
+      "nodes": {
+        "api4": 13,
+        "api2": 12,
+        "api1": 13,
+        "api3": 12
+      }
+    },
+    {
+      "second": 41,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.02,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 42,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.91,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 43,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.29,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 44,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 22.43,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 45,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.54,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 46,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.04,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 47,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.81,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 48,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 26.22,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 49,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.04,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 50,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 387.55,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 51,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 24.1,
+      "nodes": {
+        "api2": 13,
+        "api4": 12,
+        "api3": 13,
+        "api1": 12
+      }
+    },
+    {
+      "second": 52,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.83,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 53,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.55,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 54,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 37.41,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 55,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 30.72,
+      "nodes": {
+        "api2": 13,
+        "api4": 12,
+        "api3": 13,
+        "api1": 12
+      }
+    },
+    {
+      "second": 56,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 19.72,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 57,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.67,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 58,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.38,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 59,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.92,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 60,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.98,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 61,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 24.63,
+      "nodes": {
+        "api2": 12,
+        "api3": 14,
+        "api4": 13,
+        "api1": 11
+      }
+    },
+    {
+      "second": 62,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.77,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 63,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 119.8,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 64,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.64,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 65,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.31,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 66,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.48,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 67,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.67,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 68,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.55,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 69,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.17,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 70,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 23.86,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 71,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.52,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 72,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.15,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 73,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.08,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api2": 12,
+        "api3": 12
+      }
+    },
+    {
+      "second": 74,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 199.92,
+      "nodes": {
+        "api2": 13,
+        "api3": 13,
+        "api4": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 75,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 56.41,
+      "nodes": {
+        "api4": 13,
+        "api2": 13,
+        "api3": 13,
+        "api1": 11
+      }
+    },
+    {
+      "second": 76,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 44.37,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 77,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 127.9,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 78,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.85,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 79,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.49,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 80,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.31,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 81,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.93,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 82,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 82.65,
+      "nodes": {
+        "api1": 13,
+        "api2": 12,
+        "api3": 13,
+        "api4": 12
+      }
+    },
+    {
+      "second": 83,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.67,
+      "nodes": {
+        "api4": 13,
+        "api1": 13,
+        "api3": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 84,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 22.2,
+      "nodes": {
+        "api4": 13,
+        "api2": 13,
+        "api3": 12,
+        "api1": 12
+      }
+    },
+    {
+      "second": 85,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.6,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 86,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.93,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 87,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.35,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 88,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 98.54,
+      "nodes": {
+        "api1": 13,
+        "api2": 12,
+        "api3": 13,
+        "api4": 12
+      }
+    },
+    {
+      "second": 89,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.99,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 90,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.27,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 91,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.47,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 92,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.9,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 93,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.16,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 94,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 68.65,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 95,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.3,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 96,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.03,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 97,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.74,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 98,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 19.2,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 99,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.66,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 100,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.46,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 101,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 28.61,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 102,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.04,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 103,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.38,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 104,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 19.97,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 105,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.65,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 106,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.78,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 107,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.7,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 108,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 257.86,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 109,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.02,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 110,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.34,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 111,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.95,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 112,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.28,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 113,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.34,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 114,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.66,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 115,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.13,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 116,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.73,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 117,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.27,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 118,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.31,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 119,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.73,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 120,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.38,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 121,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.62,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 122,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.81,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 123,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.1,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 124,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.21,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 125,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.24,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 126,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.35,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 127,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.04,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 128,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.42,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 129,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.29,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 130,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 18.08,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 131,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 18.77,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 132,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.72,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 133,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.16,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 134,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 31.1,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 135,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.09,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 136,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 18.07,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 137,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.39,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 138,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 24.01,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 139,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.94,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 140,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.7,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 141,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.8,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 142,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.02,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 143,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.06,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 144,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 18.37,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 145,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.77,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 146,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.51,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 147,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.14,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 148,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.74,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 149,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 38.56,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 150,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.8,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 151,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.96,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 152,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.35,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 153,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.92,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 154,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.7,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 155,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.07,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 156,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.58,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 157,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.02,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 158,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 129.19,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 159,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.56,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 160,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.1,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 161,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.07,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 162,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 42.65,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 163,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 18.59,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 164,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.07,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 165,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.35,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 166,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.73,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 167,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.06,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 168,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.56,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 169,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.85,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 170,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.05,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 171,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.85,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 172,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.92,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 173,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.28,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 174,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 32.57,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 175,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.66,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 176,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 73.25,
+      "nodes": {
+        "api3": 13,
+        "api1": 12,
+        "api4": 13,
+        "api2": 12
+      }
+    },
+    {
+      "second": 177,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.93,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    },
+    {
+      "second": 178,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.28,
+      "nodes": {
+        "api3": 13,
+        "api4": 13,
+        "api1": 12,
+        "api2": 12
+      }
+    },
+    {
+      "second": 179,
+      "requests": 50,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 68.18,
+      "nodes": {
+        "api1": 13,
+        "api2": 13,
+        "api3": 12,
+        "api4": 12
+      }
+    }
+  ],
+  "node_count": 4,
+  "thresholds_met": true
+}

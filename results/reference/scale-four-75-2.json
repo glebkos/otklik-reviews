@@ -1,0 +1,135 @@
+{
+  "started_utc": "2026-12-20T12:48:04.368097+00:00",
+  "duration_s": 6,
+  "warmup_s": 2,
+  "target_rps": 75,
+  "cache_enabled": true,
+  "seed": 42,
+  "products": 1000,
+  "users": 5000,
+  "elapsed_s": 6.003,
+  "requests": 450,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p95_ms": 16.42,
+  "success_rps": 74.96,
+  "operations": {
+    "list": {
+      "requests": 45,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.76
+    },
+    "search": {
+      "requests": 90,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 21.6
+    },
+    "summary": {
+      "requests": 270,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 10.34
+    },
+    "write": {
+      "requests": 45,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 19.84
+    }
+  },
+  "nodes": {
+    "api3": 113,
+    "api4": 113,
+    "api1": 112,
+    "api2": 112
+  },
+  "cache": {
+    "MISS": 100,
+    "HIT": 170
+  },
+  "error_types": {},
+  "seconds": [
+    {
+      "second": 0,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.47,
+      "nodes": {
+        "api3": 19,
+        "api4": 19,
+        "api1": 19,
+        "api2": 18
+      }
+    },
+    {
+      "second": 1,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.42,
+      "nodes": {
+        "api2": 19,
+        "api3": 19,
+        "api4": 19,
+        "api1": 18
+      }
+    },
+    {
+      "second": 2,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 123.37,
+      "nodes": {
+        "api1": 19,
+        "api2": 19,
+        "api3": 19,
+        "api4": 18
+      }
+    },
+    {
+      "second": 3,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.73,
+      "nodes": {
+        "api4": 19,
+        "api1": 19,
+        "api2": 19,
+        "api3": 18
+      }
+    },
+    {
+      "second": 4,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.14,
+      "nodes": {
+        "api3": 19,
+        "api4": 19,
+        "api1": 19,
+        "api2": 18
+      }
+    },
+    {
+      "second": 5,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.69,
+      "nodes": {
+        "api2": 19,
+        "api3": 19,
+        "api4": 19,
+        "api1": 18
+      }
+    }
+  ],
+  "node_count": 4,
+  "thresholds_met": true
+}

@@ -1,0 +1,114 @@
+{
+  "started_utc": "2026-12-20T12:46:12.364156+00:00",
+  "duration_s": 6,
+  "warmup_s": 2,
+  "target_rps": 25,
+  "cache_enabled": true,
+  "seed": 42,
+  "products": 1000,
+  "users": 5000,
+  "elapsed_s": 6.001,
+  "requests": 150,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p95_ms": 28.83,
+  "success_rps": 25.0,
+  "operations": {
+    "list": {
+      "requests": 15,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 22.47
+    },
+    "search": {
+      "requests": 30,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 32.58
+    },
+    "summary": {
+      "requests": 90,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.95
+    },
+    "write": {
+      "requests": 15,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 29.04
+    }
+  },
+  "nodes": {
+    "api1": 150
+  },
+  "cache": {
+    "HIT": 45,
+    "MISS": 45
+  },
+  "error_types": {},
+  "seconds": [
+    {
+      "second": 0,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 21.89,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 1,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 31.79,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 2,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 23.18,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 3,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 24.38,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 4,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 21.98,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 5,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 30.79,
+      "nodes": {
+        "api1": 25
+      }
+    }
+  ],
+  "node_count": 1,
+  "thresholds_met": true
+}

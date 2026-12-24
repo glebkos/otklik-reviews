@@ -1,0 +1,114 @@
+{
+  "started_utc": "2026-12-20T12:48:47.395377+00:00",
+  "duration_s": 6,
+  "warmup_s": 2,
+  "target_rps": 100,
+  "cache_enabled": true,
+  "seed": 42,
+  "products": 1000,
+  "users": 5000,
+  "elapsed_s": 6.003,
+  "requests": 600,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p95_ms": 12.84,
+  "success_rps": 99.94,
+  "operations": {
+    "list": {
+      "requests": 60,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.87
+    },
+    "search": {
+      "requests": 120,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.5
+    },
+    "summary": {
+      "requests": 360,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 8.69
+    },
+    "write": {
+      "requests": 60,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.45
+    }
+  },
+  "nodes": {
+    "api1": 600
+  },
+  "cache": {
+    "MISS": 124,
+    "HIT": 236
+  },
+  "error_types": {},
+  "seconds": [
+    {
+      "second": 0,
+      "requests": 100,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.7,
+      "nodes": {
+        "api1": 100
+      }
+    },
+    {
+      "second": 1,
+      "requests": 100,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.12,
+      "nodes": {
+        "api1": 100
+      }
+    },
+    {
+      "second": 2,
+      "requests": 100,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 32.96,
+      "nodes": {
+        "api1": 100
+      }
+    },
+    {
+      "second": 3,
+      "requests": 100,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 9.78,
+      "nodes": {
+        "api1": 100
+      }
+    },
+    {
+      "second": 4,
+      "requests": 100,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 10.61,
+      "nodes": {
+        "api1": 100
+      }
+    },
+    {
+      "second": 5,
+      "requests": 100,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 11.62,
+      "nodes": {
+        "api1": 100
+      }
+    }
+  ],
+  "node_count": 1,
+  "thresholds_met": true
+}

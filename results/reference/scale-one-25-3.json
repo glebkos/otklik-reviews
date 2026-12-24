@@ -1,0 +1,114 @@
+{
+  "started_utc": "2026-12-20T12:46:29.800617+00:00",
+  "duration_s": 6,
+  "warmup_s": 2,
+  "target_rps": 25,
+  "cache_enabled": true,
+  "seed": 42,
+  "products": 1000,
+  "users": 5000,
+  "elapsed_s": 6.01,
+  "requests": 150,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p95_ms": 25.0,
+  "success_rps": 24.96,
+  "operations": {
+    "list": {
+      "requests": 15,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 26.75
+    },
+    "search": {
+      "requests": 30,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 27.68
+    },
+    "summary": {
+      "requests": 90,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.46
+    },
+    "write": {
+      "requests": 15,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 30.0
+    }
+  },
+  "nodes": {
+    "api1": 150
+  },
+  "cache": {
+    "HIT": 45,
+    "MISS": 45
+  },
+  "error_types": {},
+  "seconds": [
+    {
+      "second": 0,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.02,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 1,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 23.2,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 2,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 25.0,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 3,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 27.32,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 4,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 23.5,
+      "nodes": {
+        "api1": 25
+      }
+    },
+    {
+      "second": 5,
+      "requests": 25,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 26.24,
+      "nodes": {
+        "api1": 25
+      }
+    }
+  ],
+  "node_count": 1,
+  "thresholds_met": true
+}

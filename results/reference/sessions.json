@@ -1,0 +1,45 @@
+{
+  "started_utc": "2026-12-20T12:49:21.077637+00:00",
+  "virtual_visitors": 2000,
+  "max_in_flight": 20,
+  "spacing_s": 20,
+  "duration_s": 59.998,
+  "success_rps": 100.0,
+  "nodes": {
+    "api1": 1500,
+    "api3": 1500,
+    "api2": 1500,
+    "api4": 1500
+  },
+  "requests": 6000,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p95_ms": 12.96,
+  "operations": {
+    "summary": {
+      "requests": 2500,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 10.77
+    },
+    "list": {
+      "requests": 2500,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.51
+    },
+    "search": {
+      "requests": 500,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 16.0
+    },
+    "write": {
+      "requests": 500,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.79
+    }
+  },
+  "errors_by_type": {}
+}

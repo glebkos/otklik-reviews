@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Отклик · Отзывы и рейтинги</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-2 8M20 4v6h-6"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="m4 15-1 6 6-1L21 8a2 2 0 0 0 0-3l-2-2a2 2 0 0 0-3 0ZM14 5l5 5"/></symbol>
+    <symbol id="like" viewBox="0 0 24 24"><path d="M8 10 13 3q3-1 2 4l-1 3h5q3 0 2 3l-2 7H8zM3 10h5v10H3z"/></symbol>
+    <symbol id="swap" viewBox="0 0 24 24"><path d="M3 7h17l-4-4M21 17H4l4 4"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M2 15Q2 2 16 2h8q14 0 14 13v5q0 13-14 13h-7L6 39v-9q-4-3-4-10Z" fill="#006e60"/>
+          <path d="M12 16v5m8-11v15m8-12v10" stroke="#ccf993" stroke-linecap="round" stroke-width="4"/>
+        </svg>Отклик
+      </div>
+      <nav aria-label="Разделы">
+        <button id="reviewsTab" aria-current="page">Отзывы</button>
+        <button id="analyticsTab">Аналитика</button>
+      </nav>
+      <div class="side">
+        <a href="/docs" target="_blank" rel="noopener">API ↗</a>
+        <label class="user">Автор <span>u<input id="uid" type="number" min="1" max="5000" value="1" aria-label="Номер автора от 1 до 5000" required></span></label>
+      </div>
+    </div>
+  </header>
+  <noscript>Для работы витрины включите JavaScript.</noscript>
+  <main class="wrap">
+    <aside>
+      <div class="card product">
+        <div class="art">
+          <svg viewBox="0 0 330 190" width="100%" height="100%" aria-hidden="true">
+            <defs>
+              <linearGradient id="rim"><stop stop-color="#466d72"/><stop offset=".5" stop-color="#1f4348"/><stop offset="1" stop-color="#102e33"/></linearGradient>
+              <linearGradient id="band" x2=".8" y2="1"><stop stop-color="#668784"/><stop offset=".5" stop-color="#213c3c"/><stop offset="1" stop-color="#0b2427"/></linearGradient>
+              <linearGradient id="shell" x2=".7" y2=".9"><stop stop-color="#cdebd8"/><stop offset=".55" stop-color="#7ea79b"/><stop offset="1" stop-color="#446860"/></linearGradient>
+              <radialGradient id="shade"><stop stop-color="#193a2d" stop-opacity=".32"/><stop offset="1" stop-color="#1d5241" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="165" cy="90" r="111" fill="#f8ffee" opacity=".6"/>
+            <ellipse cx="164" cy="170" rx="94" ry="11" fill="url(#shade)"/>
+            <g id="headphones" transform="rotate(-13 165 97)">
+              <path d="M102 117V90a63 63 0 0 1 126 0v27" fill="none" stroke="url(#band)" stroke-width="18" stroke-linecap="round"/>
+              <path d="M103 76a63 63 0 0 1 124 0" stroke="url(#shell)" fill="none" stroke-linecap="round" stroke-width="19"/>
+              <path d="M98 69c20-66 111-61 133 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+              <g transform="rotate(-14 120 122)">
+                <rect x="92" y="93" width="37" height="67" rx="18" fill="url(#shell)"/>
+                <rect x="109" y="88" width="35" height="75" rx="17" fill="url(#rim)"/>
+                <ellipse cx="133" cy="125" rx="15" ry="33" fill="url(#band)"/>
+                <ellipse cx="135" cy="125" rx="8" ry="20" fill="#132c2c"/>
+              </g>
+              <g transform="rotate(16 213 128)">
+                <rect x="180" y="93" width="50" height="74" rx="24" fill="url(#rim)"/>
+                <rect x="197" y="92" width="46" height="76" rx="22" fill="url(#shell)"/>
+                <ellipse cx="224" cy="131" rx="22" ry="34" fill="url(#shell)" stroke="#e1f3e6" stroke-opacity=".6"/>
+                <path d="M217 129v5m6-10v13m6-10v8" stroke="#e2ffee" stroke-width="3" stroke-linecap="round"/>
+              </g>
+            </g>
+            <g id="box" style="display:none">
+              <path d="M100 62l65-30 65 30-65 30Z" fill="#9dc9ad"/>
+              <path d="M100 62v74l65 30V92Z" fill="#46786c"/>
+              <path d="M230 62v74l-65 30V92Z" fill="#27584e"/>
+              <path d="M129 48l15-7 65 30v28l-15 7V78Z" fill="#dcf4a6"/>
+              <path d="M115 112v7m9-11v20m9-14v15" stroke="#d3f998" stroke-width="5" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <span id="sku"></span>
+        </div>
+        <div class="details">
+          <button id="switch" class="link"><svg class="icon"><use href="#swap"/></svg>Сменить товар</button>
+          <h1 id="productName">Загружаем товар…</h1>
+          <div id="summary" aria-live="polite"></div>
+          <button class="primary" id="write" disabled><svg class="icon"><use href="#pen"/></svg>Написать отзыв</button>
+        </div>
+      </div>
+      <div class="card diagnostics">
+        <div class="row"><strong>Запрос сводки</strong><button class="link" id="update"><svg class="icon"><use href="#refresh"/></svg>Обновить</button></div>
+        <div class="row"><span>Узел API</span><code id="node">—</code></div>
+        <div class="row"><span>Кэш Hazelcast</span><code id="cache">—</code></div>
+        <label><input id="bypass" type="checkbox">Запросить без кэша</label>
+      </div>
+    </aside>
+    <section>
+      <div id="message" role="status" hidden></div>
+      <div id="reviewsPanel">
+        <div class="row"><h2>Отзывы покупателей</h2><button class="reload" id="reload" title="Обновить отзывы" aria-label="Обновить отзывы"><svg class="icon"><use href="#refresh"/></svg></button></div>
+        <form id="filters" class="toolbar">
+          <label class="search"><svg class="icon"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><input id="q" type="search" maxlength="150" placeholder="Поиск по отзывам" aria-label="Поиск по отзывам"></label>
+          <select id="rating" aria-label="Фильтр по оценке">
+            <option value="">Все оценки</option><option value="5">5 звёзд</option><option value="4">4 звезды</option><option value="3">3 звезды</option><option value="2">2 звезды</option><option value="1">1 звезда</option><option value="1-2">1–2 звезды</option><option value="4-5">4–5 звёзд</option>
+          </select>
+          <select id="sort" aria-label="Сортировка"><option value="newest">Сначала новые</option><option value="helpful">Сначала полезные</option></select>
+        </form>
+        <div class="row results"><span id="found" aria-live="polite"></span><button class="link" id="reset" hidden>Сбросить фильтры</button></div>
+        <div id="feed"></div>
+        <div class="row" id="paging" hidden><button id="prev">← Назад</button><span id="page"></span><button id="next">Далее →</button></div>
+      </div>
+      <div id="analyticsPanel" hidden>
+        <h2>Аналитика отзывов</h2>
+        <form id="period" class="toolbar">
+          <label>С <input type="date" id="start"></label>
+          <label>По <input type="date" id="end"></label>
+          <button class="primary">Показать</button>
+          <button class="link" type="reset">За всё время</button>
+        </form>
+        <div id="analytics" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <dialog id="picker" aria-label="Выбор товара">
+    <form id="choose">
+      <div class="row"><h2>Выбор товара</h2><button type="button" class="close" aria-label="Закрыть">×</button></div>
+      <label>Номер товара <input id="pid" type="number" placeholder="От 1 до 1000" min="1" max="1000" required></label>
+      <button class="primary">Открыть товар</button>
+      <h3>Товары из каталога</h3><div id="catalog"></div>
+    </form>
+  </dialog>
+  <dialog id="editor" aria-label="Новый отзыв">
+    <form id="reviewForm">
+      <div class="row"><h2>Новый отзыв</h2><button type="button" class="close" aria-label="Закрыть">×</button></div>
+      <p id="subject"></p>
+      <fieldset><legend>Оценка</legend><div id="stars"></div></fieldset>
+      <label>Заголовок<input id="title" required maxlength="150" placeholder="Главное впечатление"></label>
+      <label>Текст отзыва<textarea id="text" rows="5" maxlength="4000" required placeholder="Что понравилось? Что можно улучшить?"></textarea></label>
+      <div id="error" role="alert"></div>
+      <button class="primary" id="submit">Опубликовать</button>
+    </form>
+  </dialog>
+</body>
+</html>

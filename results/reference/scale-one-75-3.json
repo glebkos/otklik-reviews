@@ -1,0 +1,114 @@
+{
+  "started_utc": "2026-12-20T12:48:13.024671+00:00",
+  "duration_s": 6,
+  "warmup_s": 2,
+  "target_rps": 75,
+  "cache_enabled": true,
+  "seed": 42,
+  "products": 1000,
+  "users": 5000,
+  "elapsed_s": 6.002,
+  "requests": 450,
+  "errors": 0,
+  "error_rate": 0.0,
+  "p95_ms": 13.78,
+  "success_rps": 74.98,
+  "operations": {
+    "list": {
+      "requests": 45,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 15.78
+    },
+    "search": {
+      "requests": 90,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.63
+    },
+    "summary": {
+      "requests": 270,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 8.33
+    },
+    "write": {
+      "requests": 45,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 17.51
+    }
+  },
+  "nodes": {
+    "api1": 450
+  },
+  "cache": {
+    "MISS": 103,
+    "HIT": 167
+  },
+  "error_types": {},
+  "seconds": [
+    {
+      "second": 0,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.75,
+      "nodes": {
+        "api1": 75
+      }
+    },
+    {
+      "second": 1,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 50.09,
+      "nodes": {
+        "api1": 75
+      }
+    },
+    {
+      "second": 2,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.51,
+      "nodes": {
+        "api1": 75
+      }
+    },
+    {
+      "second": 3,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 13.16,
+      "nodes": {
+        "api1": 75
+      }
+    },
+    {
+      "second": 4,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 14.29,
+      "nodes": {
+        "api1": 75
+      }
+    },
+    {
+      "second": 5,
+      "requests": 75,
+      "errors": 0,
+      "error_rate": 0.0,
+      "p95_ms": 12.63,
+      "nodes": {
+        "api1": 75
+      }
+    }
+  ],
+  "node_count": 1,
+  "thresholds_met": true
+}

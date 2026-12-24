@@ -1,0 +1,87 @@
+name: a5reviews
+x-app: &app
+  image: a5-reviews:local
+  build: .
+  restart: unless-stopped
+  depends_on:
+    init:
+      condition: service_completed_successfully
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+    interval: 12s
+    timeout: 4s
+    retries: 8
+    start_period: 5s
+services:
+  mongo:
+    image: mongo:7.0
+    command: ["mongod","--replSet","rs0","--bind_ip_all","--wiredTigerCacheSizeGB","0.25"]
+    volumes: ["data:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand('ping').ok ? 0 : 1)"]
+      interval: 20s
+      start_period: 5s
+      timeout: 10s
+      retries: 8
+  opensearch:
+    image: opensearchproject/opensearch:2.17.1
+    environment:
+      discovery.type: single-node
+      DISABLE_INSTALL_DEMO_CONFIG: "true"
+      DISABLE_SECURITY_PLUGIN: "true"
+      OPENSEARCH_JAVA_OPTS: "-Xms384m -Xmx384m -XX:ActiveProcessorCount=2"
+      node.store.allow_mmap: "false"
+    volumes: ["search:/usr/share/opensearch/data"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:9200/_cluster/health"]
+      interval: 5s
+      timeout: 4s
+      retries: 40
+  hazelcast:
+    image: hazelcast/hazelcast:5.5.0-slim
+    environment:
+      HZ_CLUSTERNAME: a5
+      HZ_NETWORK_JOIN_MULTICAST_ENABLED: "false"
+      HZ_NETWORK_JOIN_AUTODETECTION_ENABLED: "false"
+      JAVA_OPTS: "-Xms96m -Xmx192m -XX:ActiveProcessorCount=2 -Dhazelcast.phone.home.enabled=false"
+  init:
+    image: a5-reviews:local
+    build: .
+    depends_on:
+      mongo:
+        condition: service_healthy
+      opensearch:
+        condition: service_healthy
+      hazelcast:
+        condition: service_started
+    command: ["python","-m","scripts.seed"]
+  api1:
+    <<: *app
+    environment: {NODE_ID: api1}
+  api2:
+    <<: *app
+    environment: {NODE_ID: api2}
+  api3:
+    <<: *app
+    environment: {NODE_ID: api3}
+  api4:
+    <<: *app
+    environment: {NODE_ID: api4}
+  worker:
+    <<: *app
+    command: ["python", "-m", "app.worker"]
+    healthcheck:
+      disable: true
+  gateway:
+    build:
+      context: .
+      dockerfile: Gateway.Dockerfile
+    ports: ["127.0.0.1:${A5_PORT:-8095}:80"]
+    depends_on:
+      api1: {condition: service_healthy}
+      api2: {condition: service_healthy}
+      api3: {condition: service_healthy}
+      api4: {condition: service_healthy}
+volumes:
+  data:
+  search:

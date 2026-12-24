@@ -1,0 +1,120 @@
+{
+  "started_utc": "2026-12-24T21:25:08.626009+00:00",
+  "url": "http://gateway/api/products/p1/summary",
+  "timeout_s": 15,
+  "steps": [
+    {
+      "requests": 100,
+      "connected": 100,
+      "error_rate": 0.0,
+      "sent": 100,
+      "max_in_flight": 100,
+      "send_window_ms": 3.46,
+      "elapsed_ms": 46.37,
+      "responses": 100,
+      "success": 100,
+      "codes": {
+        "200": 100
+      },
+      "nodes": {
+        "api1": 25,
+        "api4": 25,
+        "api2": 25,
+        "api3": 25
+      },
+      "cache": {
+        "HIT": 100
+      },
+      "errors": 0,
+      "error_types": {},
+      "p95_ms": 46.1,
+      "first_success_ms": 28.42,
+      "last_success_ms": 46.37
+    },
+    {
+      "requests": 500,
+      "connected": 500,
+      "error_rate": 0.0,
+      "sent": 500,
+      "max_in_flight": 500,
+      "send_window_ms": 8.52,
+      "elapsed_ms": 135.0,
+      "responses": 500,
+      "success": 500,
+      "codes": {
+        "200": 500
+      },
+      "nodes": {
+        "api4": 125,
+        "api2": 125,
+        "api1": 125,
+        "api3": 125
+      },
+      "cache": {
+        "HIT": 500
+      },
+      "errors": 0,
+      "error_types": {},
+      "p95_ms": 133.81,
+      "first_success_ms": 55.92,
+      "last_success_ms": 134.99
+    },
+    {
+      "requests": 1000,
+      "connected": 1000,
+      "error_rate": 0.0,
+      "sent": 1000,
+      "max_in_flight": 1000,
+      "send_window_ms": 26.37,
+      "elapsed_ms": 293.82,
+      "responses": 1000,
+      "success": 1000,
+      "codes": {
+        "200": 1000
+      },
+      "nodes": {
+        "api4": 250,
+        "api1": 250,
+        "api3": 250,
+        "api2": 250
+      },
+      "cache": {
+        "HIT": 1000
+      },
+      "errors": 0,
+      "error_types": {},
+      "p95_ms": 289.49,
+      "first_success_ms": 36.95,
+      "last_success_ms": 293.81
+    },
+    {
+      "requests": 2000,
+      "connected": 2000,
+      "error_rate": 0.0,
+      "sent": 2000,
+      "max_in_flight": 2000,
+      "send_window_ms": 66.96,
+      "elapsed_ms": 1728.17,
+      "responses": 2000,
+      "success": 2000,
+      "codes": {
+        "200": 2000
+      },
+      "nodes": {
+        "api3": 500,
+        "api4": 500,
+        "api1": 500,
+        "api2": 500
+      },
+      "cache": {
+        "HIT": 1999,
+        "MISS": 1
+      },
+      "errors": 0,
+      "error_types": {},
+      "p95_ms": 1638.25,
+      "first_success_ms": 89.88,
+      "last_success_ms": 1728.16
+    }
+  ]
+}
