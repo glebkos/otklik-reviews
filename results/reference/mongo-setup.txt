@@ -1,0 +1,62 @@
+26.12.2026 · Фрагмент журнала mongod в контейнере a5replica-mongo-1. Первичная сборка rs0.
+{"t":{"$date":"2026-12-26T14:21:15.300+00:00"},"s":"I",  "c":"REPL",     "id":21356,   "ctx":"conn7","msg":"replSetInitiate admin command received from client"}
+{"t":{"$date":"2026-12-26T14:21:15.314+00:00"},"s":"I",  "c":"REPL",     "id":21357,   "ctx":"conn7","msg":"replSetInitiate config object parses ok","attr":{"numMembers":3}}
+
+27.12.2026 · Лог init при повторном запуске, тома сохранены.
+Проверен существующий rs0, участники: mongo:27017, mongo2:27017, mongo3:27017
+replSetGetStatus: {'mongo:27017': 'SECONDARY', 'mongo2:27017': 'PRIMARY', 'mongo3:27017': 'SECONDARY'}
+Содержимое MongoDB: 71 товаров, 5200 авторов, 2274 отзывов
+В OpenSearch 2274 отзывов
+
+Состав набора по rs.conf().members.map(m => [m.host, m.votes]) перед отключениями.
+[
+  [
+    'mongo:27017',
+    1
+  ],
+  [
+    'mongo2:27017',
+    1
+  ],
+  [
+    'mongo3:27017',
+    1
+  ]
+]
+
+Имя набора и пары name, stateStr из rs.status() перед отключениями.
+rs0
+[
+  [
+    'mongo:27017',
+    'SECONDARY'
+  ],
+  [
+    'mongo2:27017',
+    'PRIMARY'
+  ],
+  [
+    'mongo3:27017',
+    'SECONDARY'
+  ]
+]
+
+Шаг 4. Вывод проверки ролей (последние четыре строки команды status).
+Набор реплик rs0. Состав по replSetGetConfig:
+  mongo:27017   голосов 1   SECONDARY
+  mongo2:27017   голосов 1   выключен
+  mongo3:27017   голосов 1   выключен
+
+Шаг 4. GET /api/products/p1/summary?cache=false, тело и код ответа.
+{"detail":"Сервис временно недоступен. Повторите запрос."}
+HTTP 503
+
+Шаг 5. Вывод проверки ролей (последние четыре строки команды status).
+Набор реплик rs0. Состав по replSetGetConfig:
+  mongo:27017   голосов 1   PRIMARY
+  mongo2:27017   голосов 1   выключен
+  mongo3:27017   голосов 1   SECONDARY
+
+Шаг 5. GET /api/products/p1/summary?cache=false, тело и код ответа.
+{"product_id":"p1","name":"Беспроводные наушники Nord 01","review_count":51,"rating_sum":202,"average_rating":3.96}
+HTTP 200

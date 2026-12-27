@@ -1,0 +1,531 @@
+{
+  "started_utc": "2026-12-26T14:25:52.490053+00:00",
+  "product": "failover-c76610d4ab264026bce5753d88353bbf",
+  "stages": [
+    {
+      "phase": "baseline",
+      "roles": {
+        "mongo": "SECONDARY",
+        "mongo2": "SECONDARY",
+        "mongo3": "PRIMARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api1",
+        "cache": null,
+        "ms": 171.9
+      },
+      "read": {
+        "http": 200,
+        "node": "api2",
+        "cache": "BYPASS",
+        "ms": 8.8
+      },
+      "review_id": "c096a6c870ad4afab0409d6e0ed3e56c",
+      "rating": 5,
+      "verified_members": [
+        "mongo",
+        "mongo2",
+        "mongo3"
+      ],
+      "count": 1,
+      "rating_sum": 5
+    },
+    {
+      "phase": "secondary_off",
+      "roles": {
+        "mongo2": "SECONDARY",
+        "mongo3": "PRIMARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api2",
+        "cache": null,
+        "ms": 22.9
+      },
+      "read": {
+        "http": 200,
+        "node": "api3",
+        "cache": "BYPASS",
+        "ms": 8.9
+      },
+      "review_id": "95dc767c65344c2e99da4675667af67b",
+      "rating": 4,
+      "verified_members": [
+        "mongo2",
+        "mongo3"
+      ],
+      "count": 2,
+      "rating_sum": 9
+    },
+    {
+      "phase": "primary_off",
+      "roles": {
+        "mongo": "PRIMARY",
+        "mongo2": "SECONDARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api3",
+        "cache": null,
+        "ms": 343.3
+      },
+      "read": {
+        "http": 200,
+        "node": "api4",
+        "cache": "BYPASS",
+        "ms": 8.7
+      },
+      "review_id": "698f02f6411e4fcf885abf2bb0c5ca49",
+      "rating": 3,
+      "verified_members": [
+        "mongo",
+        "mongo2"
+      ],
+      "count": 3,
+      "rating_sum": 12
+    },
+    {
+      "phase": "no_majority",
+      "roles": {
+        "mongo": "SECONDARY"
+      },
+      "write": {
+        "http": 503,
+        "node": "api1",
+        "cache": null,
+        "ms": 5226.2
+      },
+      "read": {
+        "http": 503,
+        "node": "api2",
+        "cache": null,
+        "ms": 5145.6
+      },
+      "verified_members": [
+        "mongo"
+      ],
+      "count": 3,
+      "rating_sum": 12
+    },
+    {
+      "phase": "majority_restored",
+      "roles": {
+        "mongo": "PRIMARY",
+        "mongo2": "SECONDARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api3",
+        "cache": null,
+        "ms": 30.0
+      },
+      "read": {
+        "http": 200,
+        "node": "api4",
+        "cache": "BYPASS",
+        "ms": 6.1
+      },
+      "review_id": "f7a6970667154cefb80309c1dda8c6f0",
+      "rating": 2,
+      "verified_members": [
+        "mongo",
+        "mongo2"
+      ],
+      "count": 4,
+      "rating_sum": 14
+    },
+    {
+      "phase": "all_restored",
+      "roles": {
+        "mongo": "PRIMARY",
+        "mongo2": "SECONDARY",
+        "mongo3": "SECONDARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api1",
+        "cache": null,
+        "ms": 19.2
+      },
+      "read": {
+        "http": 200,
+        "node": "api2",
+        "cache": "BYPASS",
+        "ms": 8.0
+      },
+      "review_id": "0e5fe5216bac44d68e505dcf4e4f8818",
+      "rating": 1,
+      "verified_members": [
+        "mongo",
+        "mongo2",
+        "mongo3"
+      ],
+      "count": 5,
+      "rating_sum": 15
+    }
+  ],
+  "passed": true,
+  "secondary_restored": {
+    "roles": {
+      "mongo": "SECONDARY",
+      "mongo2": "SECONDARY",
+      "mongo3": "PRIMARY"
+    },
+    "verified": [
+      "mongo",
+      "mongo2",
+      "mongo3"
+    ]
+  },
+  "primary_change": {
+    "old": "mongo3",
+    "new": "mongo",
+    "stop_to_detection_s": 17.338
+  },
+  "transition_reads": [
+    {
+      "start_s": 0.005,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 15.2
+    },
+    {
+      "start_s": 0.371,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 16.6
+    },
+    {
+      "start_s": 0.745,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 30.1
+    },
+    {
+      "start_s": 1.125,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 13.2
+    },
+    {
+      "start_s": 1.493,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 21.0
+    },
+    {
+      "start_s": 1.868,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 7.0
+    },
+    {
+      "start_s": 2.234,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 27.9
+    },
+    {
+      "start_s": 2.622,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 7.5
+    },
+    {
+      "start_s": 2.98,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 14.7
+    },
+    {
+      "start_s": 3.352,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 23.9
+    },
+    {
+      "start_s": 3.731,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 15.5
+    },
+    {
+      "start_s": 4.104,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 11.9
+    },
+    {
+      "start_s": 4.47,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 17.9
+    },
+    {
+      "start_s": 4.841,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 13.5
+    },
+    {
+      "start_s": 5.21,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 16.5
+    },
+    {
+      "start_s": 5.577,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 16.6
+    },
+    {
+      "start_s": 5.954,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 4.9
+    },
+    {
+      "start_s": 6.32,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 12.8
+    },
+    {
+      "start_s": 6.69,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 13.0
+    },
+    {
+      "start_s": 7.06,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 4.8
+    },
+    {
+      "start_s": 7.421,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 16.2
+    },
+    {
+      "start_s": 7.797,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 17.8
+    },
+    {
+      "start_s": 8.165,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 35.0
+    },
+    {
+      "start_s": 8.555,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 16.8
+    },
+    {
+      "start_s": 8.925,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 11.9
+    },
+    {
+      "start_s": 9.295,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 10.8
+    },
+    {
+      "start_s": 9.666,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 26.7
+    },
+    {
+      "start_s": 10.051,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 25.7
+    },
+    {
+      "start_s": 10.435,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 11.1
+    },
+    {
+      "start_s": 10.806,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 12.9
+    },
+    {
+      "start_s": 11.169,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 6.1
+    },
+    {
+      "start_s": 11.535,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 26.8
+    },
+    {
+      "start_s": 11.914,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 6.9
+    },
+    {
+      "start_s": 12.273,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 6.6
+    },
+    {
+      "start_s": 12.638,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 18.4
+    },
+    {
+      "start_s": 13.008,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 23.4
+    },
+    {
+      "start_s": 13.385,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 13.8
+    },
+    {
+      "start_s": 13.754,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 25.7
+    },
+    {
+      "start_s": 14.137,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 22.0
+    },
+    {
+      "start_s": 14.517,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 30.2
+    },
+    {
+      "start_s": 14.903,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 24.4
+    },
+    {
+      "start_s": 15.285,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 20.4
+    },
+    {
+      "start_s": 15.666,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 26.4
+    },
+    {
+      "start_s": 16.05,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 23.6
+    },
+    {
+      "start_s": 16.426,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 6.1
+    },
+    {
+      "start_s": 16.79,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 3.8
+    },
+    {
+      "start_s": 17.154,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 8.6
+    }
+  ],
+  "indexed": {
+    "0e5fe5216bac44d68e505dcf4e4f8818": 1,
+    "f7a6970667154cefb80309c1dda8c6f0": 2,
+    "698f02f6411e4fcf885abf2bb0c5ca49": 3,
+    "95dc767c65344c2e99da4675667af67b": 4,
+    "c096a6c870ad4afab0409d6e0ed3e56c": 5
+  },
+  "confirmed": {
+    "c096a6c870ad4afab0409d6e0ed3e56c": 5,
+    "95dc767c65344c2e99da4675667af67b": 4,
+    "698f02f6411e4fcf885abf2bb0c5ca49": 3,
+    "f7a6970667154cefb80309c1dda8c6f0": 2,
+    "0e5fe5216bac44d68e505dcf4e4f8818": 1
+  }
+}

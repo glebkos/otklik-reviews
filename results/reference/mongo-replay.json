@@ -1,0 +1,551 @@
+{
+  "started_utc": "2026-12-27T17:31:48.451861+00:00",
+  "product": "failover-5b0df7942d4f498ab26aa0fa71498b19",
+  "stages": [
+    {
+      "phase": "baseline",
+      "roles": {
+        "mongo": "SECONDARY",
+        "mongo2": "PRIMARY",
+        "mongo3": "SECONDARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api1",
+        "cache": null,
+        "ms": 163.8
+      },
+      "read": {
+        "http": 200,
+        "node": "api2",
+        "cache": "BYPASS",
+        "ms": 12.7
+      },
+      "review_id": "541a9af93a0c4cb8b95f8facdb73550c",
+      "rating": 5,
+      "verified_members": [
+        "mongo",
+        "mongo2",
+        "mongo3"
+      ],
+      "count": 1,
+      "rating_sum": 5
+    },
+    {
+      "phase": "secondary_off",
+      "roles": {
+        "mongo2": "PRIMARY",
+        "mongo3": "SECONDARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api2",
+        "cache": null,
+        "ms": 25.9
+      },
+      "read": {
+        "http": 200,
+        "node": "api3",
+        "cache": "BYPASS",
+        "ms": 10.7
+      },
+      "review_id": "bba945df1fb840e0acfbf745d1b59f3b",
+      "rating": 4,
+      "verified_members": [
+        "mongo2",
+        "mongo3"
+      ],
+      "count": 2,
+      "rating_sum": 9
+    },
+    {
+      "phase": "primary_off",
+      "roles": {
+        "mongo": "PRIMARY",
+        "mongo3": "SECONDARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api1",
+        "cache": null,
+        "ms": 303.9
+      },
+      "read": {
+        "http": 200,
+        "node": "api2",
+        "cache": "BYPASS",
+        "ms": 3.7
+      },
+      "review_id": "96bc7fe298b7471a89fcded0e3948dce",
+      "rating": 3,
+      "verified_members": [
+        "mongo",
+        "mongo3"
+      ],
+      "count": 3,
+      "rating_sum": 12
+    },
+    {
+      "phase": "no_majority",
+      "roles": {
+        "mongo": "SECONDARY"
+      },
+      "write": {
+        "http": 503,
+        "node": "api3",
+        "cache": null,
+        "ms": 5287.2
+      },
+      "read": {
+        "http": 503,
+        "node": "api4",
+        "cache": null,
+        "ms": 5196.0
+      },
+      "verified_members": [
+        "mongo"
+      ],
+      "count": 3,
+      "rating_sum": 12
+    },
+    {
+      "phase": "majority_restored",
+      "roles": {
+        "mongo": "PRIMARY",
+        "mongo3": "SECONDARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api2",
+        "cache": null,
+        "ms": 24.1
+      },
+      "read": {
+        "http": 200,
+        "node": "api3",
+        "cache": "BYPASS",
+        "ms": 6.8
+      },
+      "review_id": "67d034771c414f9a8f789c29a69c0517",
+      "rating": 2,
+      "verified_members": [
+        "mongo",
+        "mongo3"
+      ],
+      "count": 4,
+      "rating_sum": 14
+    },
+    {
+      "phase": "all_restored",
+      "roles": {
+        "mongo": "PRIMARY",
+        "mongo2": "SECONDARY",
+        "mongo3": "SECONDARY"
+      },
+      "write": {
+        "http": 201,
+        "node": "api1",
+        "cache": null,
+        "ms": 26.8
+      },
+      "read": {
+        "http": 200,
+        "node": "api2",
+        "cache": "BYPASS",
+        "ms": 10.2
+      },
+      "review_id": "e0152352025e4174be0099888fcfd5c6",
+      "rating": 1,
+      "verified_members": [
+        "mongo",
+        "mongo2",
+        "mongo3"
+      ],
+      "count": 5,
+      "rating_sum": 15
+    }
+  ],
+  "actions": [
+    {
+      "utc": "2026-12-27T17:32:12.741952+00:00",
+      "command": "docker compose -p a5replica -f compose.yaml -f compose.replica.yaml stop -t 20 mongo"
+    },
+    {
+      "utc": "2026-12-27T17:32:31.544953+00:00",
+      "command": "docker compose -p a5replica -f compose.yaml -f compose.replica.yaml start mongo"
+    },
+    {
+      "utc": "2026-12-27T17:32:34.701875+00:00",
+      "command": "docker compose -p a5replica -f compose.yaml -f compose.replica.yaml stop -t 20 mongo2"
+    },
+    {
+      "utc": "2026-12-27T17:32:52.607988+00:00",
+      "command": "docker compose -p a5replica -f compose.yaml -f compose.replica.yaml stop -t 20 mongo3"
+    },
+    {
+      "utc": "2026-12-27T17:33:43.160959+00:00",
+      "command": "docker compose -p a5replica -f compose.yaml -f compose.replica.yaml start mongo3"
+    },
+    {
+      "utc": "2026-12-27T17:34:02.449218+00:00",
+      "command": "docker compose -p a5replica -f compose.yaml -f compose.replica.yaml start mongo2"
+    }
+  ],
+  "passed": true,
+  "config": {
+    "name": "rs0",
+    "votes": {
+      "mongo:27017": 1,
+      "mongo2:27017": 1,
+      "mongo3:27017": 1
+    }
+  },
+  "secondary_restored": {
+    "roles": {
+      "mongo": "SECONDARY",
+      "mongo2": "PRIMARY",
+      "mongo3": "SECONDARY"
+    },
+    "verified": [
+      "mongo",
+      "mongo2",
+      "mongo3"
+    ]
+  },
+  "primary_change": {
+    "old": "mongo2",
+    "new": "mongo",
+    "stop_to_detection_s": 16.372
+  },
+  "transition_reads": [
+    {
+      "start_s": 0.002,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 22.1
+    },
+    {
+      "start_s": 0.377,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 10.7
+    },
+    {
+      "start_s": 0.74,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 30.4
+    },
+    {
+      "start_s": 1.125,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 24.2
+    },
+    {
+      "start_s": 1.5,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 6.6
+    },
+    {
+      "start_s": 1.861,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 18.0
+    },
+    {
+      "start_s": 2.232,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 25.0
+    },
+    {
+      "start_s": 2.609,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 16.5
+    },
+    {
+      "start_s": 2.977,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 14.3
+    },
+    {
+      "start_s": 3.343,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 15.6
+    },
+    {
+      "start_s": 3.71,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 16.3
+    },
+    {
+      "start_s": 4.079,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 9.2
+    },
+    {
+      "start_s": 4.441,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 17.5
+    },
+    {
+      "start_s": 4.811,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 13.2
+    },
+    {
+      "start_s": 5.176,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 11.9
+    },
+    {
+      "start_s": 5.54,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 15.1
+    },
+    {
+      "start_s": 5.907,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 14.7
+    },
+    {
+      "start_s": 6.276,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 6.0
+    },
+    {
+      "start_s": 6.633,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 14.5
+    },
+    {
+      "start_s": 6.999,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 24.6
+    },
+    {
+      "start_s": 7.378,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 16.0
+    },
+    {
+      "start_s": 7.748,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 5.3
+    },
+    {
+      "start_s": 8.105,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 26.7
+    },
+    {
+      "start_s": 8.483,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 15.3
+    },
+    {
+      "start_s": 8.849,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 8.3
+    },
+    {
+      "start_s": 9.209,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 14.5
+    },
+    {
+      "start_s": 9.576,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 7.6
+    },
+    {
+      "start_s": 9.938,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 18.7
+    },
+    {
+      "start_s": 10.311,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 16.7
+    },
+    {
+      "start_s": 10.681,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 18.4
+    },
+    {
+      "start_s": 11.051,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 10.9
+    },
+    {
+      "start_s": 11.414,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 12.4
+    },
+    {
+      "start_s": 11.778,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 14.0
+    },
+    {
+      "start_s": 12.143,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 16.3
+    },
+    {
+      "start_s": 12.513,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 12.6
+    },
+    {
+      "start_s": 12.879,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 20.4
+    },
+    {
+      "start_s": 13.253,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 14.0
+    },
+    {
+      "start_s": 13.62,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 6.9
+    },
+    {
+      "start_s": 13.978,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 4.1
+    },
+    {
+      "start_s": 14.335,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 15.1
+    },
+    {
+      "start_s": 14.702,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 17.9
+    },
+    {
+      "start_s": 15.073,
+      "http": 200,
+      "node": "api1",
+      "cache": "BYPASS",
+      "ms": 13.9
+    },
+    {
+      "start_s": 15.438,
+      "http": 200,
+      "node": "api2",
+      "cache": "BYPASS",
+      "ms": 8.5
+    },
+    {
+      "start_s": 15.797,
+      "http": 200,
+      "node": "api3",
+      "cache": "BYPASS",
+      "ms": 3.9
+    },
+    {
+      "start_s": 16.156,
+      "http": 200,
+      "node": "api4",
+      "cache": "BYPASS",
+      "ms": 14.9
+    }
+  ],
+  "indexed": {
+    "e0152352025e4174be0099888fcfd5c6": 1,
+    "67d034771c414f9a8f789c29a69c0517": 2,
+    "96bc7fe298b7471a89fcded0e3948dce": 3,
+    "bba945df1fb840e0acfbf745d1b59f3b": 4,
+    "541a9af93a0c4cb8b95f8facdb73550c": 5
+  },
+  "confirmed": {
+    "541a9af93a0c4cb8b95f8facdb73550c": 5,
+    "bba945df1fb840e0acfbf745d1b59f3b": 4,
+    "96bc7fe298b7471a89fcded0e3948dce": 3,
+    "67d034771c414f9a8f789c29a69c0517": 2,
+    "e0152352025e4174be0099888fcfd5c6": 1
+  }
+}

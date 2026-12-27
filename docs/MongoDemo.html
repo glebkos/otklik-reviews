@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отклик · Отказоустойчивость MongoDB</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142d39;font:16px/1.45 system-ui,sans-serif;background:#f6f7f3}
+main{width:min(990px,94%);margin:0 auto;padding:22px 10px 38px}
+header,.row,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #bacbc7;padding-bottom:14px;color:#425f63;font-size:14px}
+header strong{font-size:19px;color:#0c4d48}
+h1{font-size:clamp(23px,4vw,36px);line-height:1.13;margin:20px 0 17px;letter-spacing:-.03em}
+h2{font-size:clamp(20px,3vw,26px);margin:15px 0 3px}
+p{margin:6px 0 13px}button{font:inherit;cursor:pointer;background:white;border:1px solid #bdcecc;color:inherit;padding:9px 16px;border-radius:7px;line-height:1.25}
+button:focus-visible,summary:focus-visible{outline:3px solid #eb9a3a}
+button:disabled{opacity:.5;cursor:default}
+button:not(:disabled):hover{box-shadow:0 0 0 2px #73b5ac inset}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+nav button{text-align:left;font-size:14px;padding:10px 8px;white-space:nowrap}nav b{margin-right:5px}
+button[aria-current],#forward{color:white;background:#0a514d;border-color:#0a514d}
+#count{min-width:96px;text-align:right;font-size:14px;font-weight:600}
+#description{min-height:3em;max-width:950px}
+#members{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+article{border:1px solid #aebfc7;border-radius:10px;background:#fff;padding:15px;display:flex;align-items:center;gap:14px}
+article strong,article small{display:block}article strong{font:600 19px/1.35 ui-monospace,monospace}
+article small{font-size:14px}article svg{width:37px;flex-shrink:0;color:#4e7792}
+article.primary{background:#d9efe5;color:#114b42;border-color:#378671}article.primary svg{color:#14705c}
+article.off{background:#ecefed;border:1px dashed #829896;color:#506569}article.off svg{color:#8e9d9a}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:12px 0}
+th,td{font-size:15px;padding:8px 6px;border-bottom:1px solid #d5deda;text-align:right}
+th{font-size:13px;font-weight:500;color:#516c71}th:first-child,td:first-child{text-align:left}
+td.status{font-weight:700;color:#0f654c}.bad td.status{color:#b13e25}.bad #count{color:#aa3b23}
+#check{border-left:3px solid #14705c;padding-left:13px;margin:17px 0;font-size:15px}.bad #check{border-color:#b13e25}
+footer{padding:10px 0}footer span,details,.small{color:#476068;font-size:14px}details{margin-top:12px;border-top:1px solid #bdcecc;padding-top:12px}
+summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;background:white;padding:12px}
+@media(max-width:850px){nav{grid-template-columns:repeat(3,1fr)}article{flex-direction:column;gap:4px;text-align:center;padding:11px 2px}#members{gap:6px}}
+@media(max-width:540px){main{padding:12px 3px}header{font-size:12px}header strong{font-size:16px;white-space:nowrap}header span{text-align:right;max-width:180px}nav button{font-size:12px;padding:9px 4px}h1{margin-top:15px}article strong{font-size:16px}article small{font-size:12px}article svg{width:29px}th,td{font-size:12px;padding:7px 3px}#count{min-width:62px;font-size:12px}footer span{display:none}#description,#check{font-size:14px}body{font-size:15px}}
+</style></head>
+<body><main>
+<header><strong>Отклик · A5</strong><span>Запись опыта 26.12.2026 · Глеб Костин, 608</span></header>
+<h1>Что меняется при отказе узлов MongoDB</h1>
+<nav aria-label="Этапы опыта"></nav>
+<section aria-live="polite">
+<div class="row"><h2 id="heading"></h2><span id="count"></span></div>
+<p id="description"></p><div id="members"></div>
+<table><thead><tr><th>Запрос через Nginx</th><th>Узел API</th><th>HTTP</th><th>Время, мс</th></tr></thead><tbody></tbody></table>
+<div id="check"></div></section>
+<footer><button id="back">← Назад</button><span>Для перехода используйте стрелки на клавиатуре</span><button id="forward">Далее →</button></footer>
+<details><summary>Как проверяли данные и что вошло в протокол</summary>
+<p>Три голосующих узла с данными работают на одном компьютере. При публикации приложение запрашивает подтверждение большинства. Для чтения сводки выбран ведущий узел и задан параметр cache=false. После каждого шага программа напрямую сверяла идентификаторы, оценки и счётчики на доступных репликах.</p>
+<p>На странице показаны результаты сохранённого прогона из results/reference/mongo-failure.json. Переключение этапов не запускает контейнеры. Для повтора с Docker выполните в проекте <code>python3 scripts/replica.py demo --step</code> при остановленном основном стенде.</p>
+<pre id="details"></pre></details>
+</main><script>
+const run={"started_utc": "2026-12-26T14:25:52.490053+00:00", "product": "failover-c76610d4ab264026bce5753d88353bbf", "stages": [{"phase": "baseline", "roles": {"mongo": "SECONDARY", "mongo2": "SECONDARY", "mongo3": "PRIMARY"}, "write": {"http": 201, "node": "api1", "cache": null, "ms": 171.9}, "read": {"http": 200, "node": "api2", "cache": "BYPASS", "ms": 8.8}, "review_id": "c096a6c870ad4afab0409d6e0ed3e56c", "rating": 5, "verified_members": ["mongo", "mongo2", "mongo3"], "count": 1, "rating_sum": 5}, {"phase": "secondary_off", "roles": {"mongo2": "SECONDARY", "mongo3": "PRIMARY"}, "write": {"http": 201, "node": "api2", "cache": null, "ms": 22.9}, "read": {"http": 200, "node": "api3", "cache": "BYPASS", "ms": 8.9}, "review_id": "95dc767c65344c2e99da4675667af67b", "rating": 4, "verified_members": ["mongo2", "mongo3"], "count": 2, "rating_sum": 9}, {"phase": "primary_off", "roles": {"mongo": "PRIMARY", "mongo2": "SECONDARY"}, "write": {"http": 201, "node": "api3", "cache": null, "ms": 343.3}, "read": {"http": 200, "node": "api4", "cache": "BYPASS", "ms": 8.7}, "review_id": "698f02f6411e4fcf885abf2bb0c5ca49", "rating": 3, "verified_members": ["mongo", "mongo2"], "count": 3, "rating_sum": 12}, {"phase": "no_majority", "roles": {"mongo": "SECONDARY"}, "write": {"http": 503, "node": "api1", "cache": null, "ms": 5226.2}, "read": {"http": 503, "node": "api2", "cache": null, "ms": 5145.6}, "verified_members": ["mongo"], "count": 3, "rating_sum": 12}, {"phase": "majority_restored", "roles": {"mongo": "PRIMARY", "mongo2": "SECONDARY"}, "write": {"http": 201, "node": "api3", "cache": null, "ms": 30.0}, "read": {"http": 200, "node": "api4", "cache": "BYPASS", "ms": 6.1}, "review_id": "f7a6970667154cefb80309c1dda8c6f0", "rating": 2, "verified_members": ["mongo", "mongo2"], "count": 4, "rating_sum": 14}, {"phase": "all_restored", "roles": {"mongo": "PRIMARY", "mongo2": "SECONDARY", "mongo3": "SECONDARY"}, "write": {"http": 201, "node": "api1", "cache": null, "ms": 19.2}, "read": {"http": 200, "node": "api2", "cache": "BYPASS", "ms": 8.0}, "review_id": "0e5fe5216bac44d68e505dcf4e4f8818", "rating": 1, "verified_members": ["mongo", "mongo2", "mongo3"], "count": 5, "rating_sum": 15}], "passed": true, "secondary_restored": {"roles": {"mongo": "SECONDARY", "mongo2": "SECONDARY", "mongo3": "PRIMARY"}, "verified": ["mongo", "mongo2", "mongo3"]}, "primary_change": {"old": "mongo3", "new": "mongo", "stop_to_detection_s": 17.338}, "transition_reads": [{"start_s": 0.005, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 15.2}, {"start_s": 0.371, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 16.6}, {"start_s": 0.745, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 30.1}, {"start_s": 1.125, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 13.2}, {"start_s": 1.493, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 21.0}, {"start_s": 1.868, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 7.0}, {"start_s": 2.234, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 27.9}, {"start_s": 2.622, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 7.5}, {"start_s": 2.98, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 14.7}, {"start_s": 3.352, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 23.9}, {"start_s": 3.731, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 15.5}, {"start_s": 4.104, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 11.9}, {"start_s": 4.47, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 17.9}, {"start_s": 4.841, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 13.5}, {"start_s": 5.21, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 16.5}, {"start_s": 5.577, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 16.6}, {"start_s": 5.954, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 4.9}, {"start_s": 6.32, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 12.8}, {"start_s": 6.69, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 13.0}, {"start_s": 7.06, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 4.8}, {"start_s": 7.421, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 16.2}, {"start_s": 7.797, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 17.8}, {"start_s": 8.165, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 35.0}, {"start_s": 8.555, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 16.8}, {"start_s": 8.925, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 11.9}, {"start_s": 9.295, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 10.8}, {"start_s": 9.666, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 26.7}, {"start_s": 10.051, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 25.7}, {"start_s": 10.435, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 11.1}, {"start_s": 10.806, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 12.9}, {"start_s": 11.169, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 6.1}, {"start_s": 11.535, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 26.8}, {"start_s": 11.914, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 6.9}, {"start_s": 12.273, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 6.6}, {"start_s": 12.638, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 18.4}, {"start_s": 13.008, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 23.4}, {"start_s": 13.385, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 13.8}, {"start_s": 13.754, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 25.7}, {"start_s": 14.137, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 22.0}, {"start_s": 14.517, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 30.2}, {"start_s": 14.903, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 24.4}, {"start_s": 15.285, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 20.4}, {"start_s": 15.666, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 26.4}, {"start_s": 16.05, "http": 200, "node": "api3", "cache": "BYPASS", "ms": 23.6}, {"start_s": 16.426, "http": 200, "node": "api4", "cache": "BYPASS", "ms": 6.1}, {"start_s": 16.79, "http": 200, "node": "api1", "cache": "BYPASS", "ms": 3.8}, {"start_s": 17.154, "http": 200, "node": "api2", "cache": "BYPASS", "ms": 8.6}], "indexed": {"0e5fe5216bac44d68e505dcf4e4f8818": 1, "f7a6970667154cefb80309c1dda8c6f0": 2, "698f02f6411e4fcf885abf2bb0c5ca49": 3, "95dc767c65344c2e99da4675667af67b": 4, "c096a6c870ad4afab0409d6e0ed3e56c": 5}, "confirmed": {"c096a6c870ad4afab0409d6e0ed3e56c": 5, "95dc767c65344c2e99da4675667af67b": 4, "698f02f6411e4fcf885abf2bb0c5ca49": 3, "f7a6970667154cefb80309c1dda8c6f0": 2, "0e5fe5216bac44d68e505dcf4e4f8818": 1}};
+const names=['Начало','Один отказ','Выборы','Нет кворума','Два узла','Итог'];
+const titles=['Один ведущий и две вторичные реплики','Остановили вторичный узел','Остановили ведущий узел','Остался один узел из трёх','Вернули второй узел','Все три копии совпали'];
+const notes=[
+'Сначала опубликовали отзыв с оценкой 5 для нового товара. Получили его идентификатор и проверили сводку без кэша.',
+'Узел mongo отключили. У оставшейся пары есть большинство. Ведущим остался mongo3, приложение приняло второй отзыв с оценкой 4.',
+'Сначала вернули mongo и сверили три копии. Затем остановили mongo3. Новым ведущим стал mongo. Все 47 контрольных чтений при переключении вернули 200. От команды остановки до проверки ролей прошло 17,338 с. Это время включает остановку контейнера.',
+'При выключенном mongo3 остановили и mongo2. Оставшийся mongo потерял роль ведущего. Публикация прервалась на проверке автора до транзакции. Чтение сводки через API тоже требует ведущего.',
+'После запуска mongo2 снова набралось два голоса. Узел mongo стал ведущим, и приложение приняло оценку 2 ещё до возврата третьего узла.',
+'После запуска mongo3 добавили оценку 1. Идентификаторы и оценки всех пяти подтверждённых отзывов совпали на трёх узлах и в выдаче OpenSearch. Отклонённый отзыв не появился.'
+];
+const el=x=>document.getElementById(x);
+const db='<svg aria-hidden="true" viewBox="0 0 44 50" fill="none" stroke="currentColor" stroke-width="2.6"><ellipse cx="22" cy="10" rx="18" ry="7"/><path d="M4 10v29a18 7 0 0 0 36 0V10M4 24a18 7 0 0 0 36 0"/></svg>';
+let step=0;
+const nav=document.querySelector('nav');
+names.forEach((s,i)=>{const b=document.createElement('button');b.innerHTML='<b>'+(i+1)+'</b> '+s;b.onclick=()=>show(i);nav.append(b)});
+function show(i){
+step=i;const r=run.stages[i],n=Object.keys(r.roles).length;
+Array.from(nav.children).forEach((b,j)=>j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));
+document.body.classList.toggle('bad',n===1);
+el('heading').textContent=titles[i];el('description').textContent=notes[i];
+el('count').textContent='Узлов '+n+' из 3';
+el('members').innerHTML=['mongo','mongo2','mongo3'].map(m=>{
+const role=r.roles[m];
+return '<article class="'+(role||'off').toLowerCase()+'">'+db+'<div><strong>'+m+'</strong><small>'+(role==='PRIMARY'?'Ведущий':role?'Вторичный':'Остановлен')+'</small></div></article>'}).join('');
+document.querySelector('tbody').innerHTML=[['POST · Добавить отзыв',r.write],['GET · Сводка без кэша',r.read]].map(([label,a])=>'<tr><td>'+label+'</td><td>'+a.node+'</td><td class="status">'+a.http+'</td><td>'+a.ms.toFixed(1).replace('.',',')+'</td></tr>').join('');
+el('check').textContent=n===1?'На оставшемся узле напрямую прочитали все три подтверждённых отзыва с оценками 5, 4 и 3. Сумма осталась равна 12.':'Подтверждённых отзывов — '+r.count+'. Сумма оценок — '+r.rating_sum+'. '+(i===5?'Средняя оценка — 3. ':'')+'Проверены копии на '+r.verified_members.join(', ')+'.';
+el('back').disabled=i===0;el('forward').textContent=i===5?'К началу ↺':'Далее →';
+el('details').textContent=JSON.stringify({started_utc:run.started_utc,product:run.product,stage:r,...(i===2?{primary_change:run.primary_change,transition_reads:run.transition_reads}:{}),...(i===5?{confirmed:run.confirmed,indexed:run.indexed,passed:run.passed}:{})},null,2);
+}
+el('forward').onclick=()=>show((step+1)%6);el('back').onclick=()=>show(Math.max(0,step-1));
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;
+if(e.key==='ArrowRight')show(Math.min(step+1,5));if(e.key==='ArrowLeft')show(Math.max(0,step-1))});
+show(0);
+</script></body></html>

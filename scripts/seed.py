@@ -1,13 +1,15 @@
 """Повторяемая инициализация. Существующие товары и отзывы сохраняются."""
+from contextlib import ExitStack
 from datetime import datetime, timedelta, timezone
-from time import sleep
+from time import monotonic, sleep
 from random import Random
 import os
 
 from pymongo import MongoClient, UpdateOne
-from pymongo.errors import OperationFailure, ServerSelectionTimeoutError
+from pymongo.errors import AutoReconnect, OperationFailure
+from pymongo.uri_parser import parse_uri
 
-from app.db import client, db, init_db
+from app.db import URI, client, db, init_db
 from app.worker import ensure_index, process_batch
 from app.search import client as search, INDEX
 
@@ -31,29 +33,59 @@ NOTES = {
 }
 
 
-def ready():
-    # Один узел в режиме replica set позволяет выполнять транзакции на ноутбуке.
-    with MongoClient(os.getenv("MONGO_BOOTSTRAP", "mongodb://mongo:27017/?directConnection=true")) as conn:
+def initialize(nodes, hosts):
+    # Потеря тома первого узла не означает, что весь набор новый.
+    existing = False
+    for node in nodes:
         try:
-            conn.admin.command("replSetGetStatus")
+            node.admin.command("replSetGetStatus")
         except OperationFailure as exc:
-            if exc.code != 94:
-                raise
-            conn.admin.command("replSetInitiate", {"_id": "rs0", "members": [
-                {"_id": 0, "host": os.getenv("MONGO_MEMBER", "mongo:27017")} ]})
-    for _ in range(12):
+            if exc.code == 94:  # NotYetInitialized
+                continue
+            raise
+        existing = True
+        config = node.admin.command("replSetGetConfig")["config"]
+        members = config["members"]
+        if (config["_id"] != "rs0" or {m["host"] for m in members} != set(hosts)
+                or any(m.get("arbiterOnly") or m.get("votes", 1) != 1 for m in members)):
+            raise RuntimeError("Состав MongoDB отличается от ожидаемого. Конфигурация сохранена.")
+    if not existing:
+        print("replSetInitiate rs0, участники:", ", ".join(hosts), flush=True)
+        nodes[0].admin.command("replSetInitiate", {
+            "_id": "rs0", "members": [{"_id": i, "host": host} for i, host in enumerate(hosts)]
+        })
+    else:
+        print("Проверен существующий rs0, участники:", ", ".join(hosts), flush=True)
+
+
+def ready():
+    hosts = [f"{host}:{port}" for host, port in parse_uri(URI)["nodelist"]]
+    with ExitStack() as stack:
+        if len(hosts) == 1:
+            hosts = [os.getenv("MONGO_MEMBER", "mongo:27017")]
+            targets = [os.getenv("MONGO_BOOTSTRAP", "mongodb://mongo:27017/?directConnection=true")]
+        else:
+            targets = [f"mongodb://{host}/?directConnection=true" for host in hosts]
+        nodes = [stack.enter_context(MongoClient(url, serverSelectionTimeoutMS=5000)) for url in targets]
+        initialize(nodes, hosts)
+
+    deadline = monotonic() + 120
+    expected = ["PRIMARY"] + ["SECONDARY"] * (len(hosts) - 1)
+    while monotonic() < deadline:
         try:
-            if client.is_primary:
+            status = client.admin.command("replSetGetStatus")
+            if sorted(m["stateStr"] for m in status["members"]) == expected:
+                print("replSetGetStatus:", {m["name"]: m["stateStr"] for m in status["members"]})
                 return
-        except ServerSelectionTimeoutError:
-            continue
+        except AutoReconnect:
+            pass
         sleep(.5)
-    raise RuntimeError("В MongoDB не выбран ведущий узел")
+    raise RuntimeError(f"За 120 с MongoDB не достигла состояния {expected}")
 
 
-def batch(start, now):
+def batch(start, now, count=20):
     products, reviews = [], []
-    for i in range(start, start + 20):
+    for i in range(start, start + count):
         pid = f"p{i}"
         if db.products.find_one({"_id": pid}, {"_id": 1}):
             continue
@@ -91,8 +123,9 @@ def main():
     db.users.bulk_write([UpdateOne({"_id": f"u{i}"}, {"$setOnInsert": {"name": f"Автор {i}"}},
                                    upsert=True) for i in range(1, 5001)], ordered=False)
     now = datetime.now(timezone.utc)
-    for i in range(1, 1001, 20):
-        batch(i, now)
+    total = int(os.getenv("SEED_PRODUCTS", "1000"))
+    for i in range(1, total + 1, 20):
+        batch(i, now, min(20, total + 1 - i))
     print("Содержимое MongoDB:", db.products.count_documents({}), "товаров,",
           db.users.count_documents({}), "авторов,", db.reviews.count_documents({}), "отзывов")
     ensure_index()

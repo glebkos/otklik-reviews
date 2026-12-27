@@ -1,0 +1,43 @@
+# docker compose -p a5replica -f compose.yaml -f compose.replica.yaml up -d --build
+# Тома data и search из compose.yaml также принадлежат проекту a5replica.
+name: a5replica
+
+x-mongo-node: &mongo-node
+  image: mongo:7.0
+  command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--wiredTigerCacheSizeGB", "0.25"]
+  healthcheck:
+    test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand('ping').ok ? 0 : 1)"]
+    interval: 20s
+    start_period: 5s
+    timeout: 10s
+    retries: 8
+
+x-replica-client: &replica-client
+  image: a5-reviews:replica
+  environment: &mongo-env
+    MONGO_URL: "mongodb://mongo:27017,mongo2:27017,mongo3:27017/?replicaSet=rs0&w=majority&readPreference=primary"
+
+services:
+  mongo2:
+    <<: *mongo-node
+    volumes: ["data2:/data/db"]
+  mongo3:
+    <<: *mongo-node
+    volumes: ["data3:/data/db"]
+  init:
+    <<: *replica-client
+    environment:
+      <<: *mongo-env
+      SEED_PRODUCTS: "40"
+    depends_on:
+      mongo2: {condition: service_healthy}
+      mongo3: {condition: service_healthy}
+  api1: *replica-client
+  api2: *replica-client
+  api3: *replica-client
+  api4: *replica-client
+  worker: *replica-client
+
+volumes:
+  data2:
+  data3:

@@ -14,6 +14,35 @@ def main():
     source = folder / args.run
     if not source.exists():
         parser.error(f"Нет данных в {source}")
+    replica = source / "mongo-failure.json"
+    failed = replica.with_suffix(".failed.json")
+    run = json.loads(replica.read_text()) if replica.exists() else None
+    if failed.exists():
+        attempt = json.loads(failed.read_text())
+        if not run or attempt["started_utc"] > run["started_utc"]:
+            print("Последняя проверка MongoDB не завершилась успешно.", attempt["started_utc"])
+            print(attempt["error"], "Протокол:", failed.name)
+    replay = source / "mongo-replay.json"
+    runs = []
+    if run:
+        label = "MongoDB в отчёте" if args.run == "reference" else "Последняя успешная проверка MongoDB"
+        runs.append((label, run))
+    if replay.exists():
+        runs.append(("Повторная проверка MongoDB", json.loads(replay.read_text())))
+    for label, run in runs:
+        print(label, run["started_utc"])
+        print("Этап                  Узлов  PRIMARY   POST  GET  Отзывов  Сумма")
+        for stage in run["stages"]:
+            roles = stage["roles"]
+            primary = next((name for name, role in roles.items() if role == "PRIMARY"), "нет")
+            print(f"{stage['phase']:<22} {len(roles):>4}  {primary:<8} "
+                  f"{stage['write']['http']:>4} {stage['read']['http']:>4} "
+                  f"{stage['count']:>7} {stage['rating_sum']:>6}")
+        change = run["primary_change"]
+        print("Смена ведущего", change["old"], "→", change["new"])
+        print("От остановки до обнаружения нового PRIMARY (с)", change["stop_to_detection_s"])
+        print("Подтверждено", len(run["confirmed"]), "в поиске", len(run["indexed"]),
+              "проверка пройдена" if run["passed"] else "проверка не пройдена")
     for name in ("cache", "bypass", "api-failure", "search-failure", "sessions"):
         file = source / (name + ".json")
         if not file.exists():
